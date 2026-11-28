@@ -1,26 +1,26 @@
 {
-  "generated": "2026-11-25",
-  "note": "Sprawdzono insiderow/kongres/13F (OpenInsider, QuiverQuant, Benzinga, Kadoa, StockCircle) dla 5 tickerow (HPE/DELL/MU/OKTA/LITE). ZADEN nie ma SWIEZEGO (<=7d) klastra KUPNA insiderow: OKTA i MU per saldo sprzedajacy, DELL 0 zakupow / 6 sprzedazy w 90d (stan ~23 IX), HPE tylko stare Form 4 z 2025, LITE brak. Transakcje kongresu dla MU/DELL istnieja, ale z polowy 2026 (stare, mieszane). 13F Q3 niepotwierdzone. Brak swiezej sprzedazy klastrowej -> cluster_sell=false dla wszystkich, by nie wywolac falszywego HARD_BLOCK. Wynik: NEUTRAL dla wszystkich 5.",
+  "generated": "2026-11-28",
+  "note": "Sprawdzono insiderow/kongres/13F (OpenInsider, QuiverQuant, Benzinga, Kadoa, StockCircle, AltIndex, TipRanks, EarningsWhispers) dla 5 tickerow (MU/LITE/DELL/OKTA/MRVL). ZADEN nie ma SWIEZEGO (<=7d) klastra KUPNA insiderow: MU per saldo sprzedajacy (~45M sprzedazy Q2, kupno dyrektora z I 2026 = stare), OKTA kupno dyrektora 267k vs sprzedaze 1.2M w Q2, MRVL 0 kupujacych / 3 sprzedajacych w 90d (ostatnie kupno CEO IX 2025), DELL i LITE brak istotnych danych insiderow. Transakcje kongresu dla MU/DELL/MRVL istnieja, ale z I-VII 2026 (stare, mieszane). 13F Q3 niepotwierdzone. Brak swiezej sprzedazy klastrowej -> cluster_sell=false dla wszystkich, by nie wywolac falszywego HARD_BLOCK. price_vs_52wh_pct=0 (zrodla cen rozbiezne, nie fabrykuje). Wynik: NEUTRAL dla wszystkich 5.",
   "insiders": {
-    "HPE":  {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -34, "cluster_sell": false},
-    "DELL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -10, "cluster_sell": false},
-    "MU":   {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -5,  "cluster_sell": false},
-    "OKTA": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -24, "cluster_sell": false},
-    "LITE": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -13, "cluster_sell": false}
+    "MU":   {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false},
+    "LITE": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false},
+    "DELL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false},
+    "OKTA": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false},
+    "MRVL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false}
   },
   "funds": {
-    "HPE": [],
-    "DELL": [],
     "MU": [],
+    "LITE": [],
+    "DELL": [],
     "OKTA": [],
-    "LITE": []
+    "MRVL": []
   },
   "politicians": {
-    "HPE": [],
-    "DELL": [],
     "MU": [],
+    "LITE": [],
+    "DELL": [],
     "OKTA": [],
-    "LITE": []
+    "MRVL": []
   },
   "sector_exits": []
 }
