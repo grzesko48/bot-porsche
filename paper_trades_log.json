@@ -1890,5 +1890,49 @@
     "value_pln": 3400.0,
     "pnl_pln": 0.0,
     "reason": "wejście (sleeve, score 6.0)"
+  },
+  {
+    "date": "2026-11-29",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "SELL",
+    "shares": 1146.5428,
+    "price_usd": 0.95,
+    "value_pln": 4444.0,
+    "pnl_pln": -0.0,
+    "reason": "stop trafiony (zwrot -0.0%)"
+  },
+  {
+    "date": "2026-11-29",
+    "ticker": "RKLB",
+    "tag": "sleeve",
+    "side": "SELL",
+    "shares": 16.3784,
+    "price_usd": 50.88,
+    "value_pln": 3400.0,
+    "pnl_pln": 0.0,
+    "reason": "stop trafiony (zwrot +0.0%)"
+  },
+  {
+    "date": "2026-11-29",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "BUY",
+    "shares": 1146.5428,
+    "price_usd": 0.95,
+    "value_pln": 4444.0,
+    "pnl_pln": 0.0,
+    "reason": "wejście (sleeve, score 6.6)"
+  },
+  {
+    "date": "2026-11-29",
+    "ticker": "RKLB",
+    "tag": "sleeve",
+    "side": "BUY",
+    "shares": 16.3784,
+    "price_usd": 50.88,
+    "value_pln": 3400.0,
+    "pnl_pln": 0.0,
+    "reason": "wejście (sleeve, score 6.0)"
   }
 ]

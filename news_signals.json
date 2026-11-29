@@ -1,18 +1,33 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "signals": [
+    {
+      "ticker": "DELL",
+      "has_catalyst": true,
+      "catalyst_type": "earnings_guidance",
+      "direction": "bullish",
+      "headline": "Q3 FY27 duzo powyzej prognoz; backlog AI 132,3 mld, guidance FY27 podniesiony do 202 mld",
+      "as_of": "2026-11-24",
+      "confidence": 0.9,
+      "source_count": 3,
+      "sources": [
+        {"label": "Dell 8-K (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"},
+        {"label": "247wallst", "url": "https://247wallst.com/companies/dell/earnings/"},
+        {"label": "investingnews", "url": "https://investingnews.com/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results/"}
+      ]
+    },
     {
       "ticker": "MU",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Supercykl HBM silny (podaz 2027 zakontraktowana po wyzszych cenach, TAM HBM >100B w FY27), ostatni kwartal beat-and-raise — ale to wyniki z konca X, NIE <=7d. Brak swiezego dyskretnego katalizatora w oknie; nast. wyniki ~polowa XII (okno ryzyka).",
-      "as_of": "2026-11-28",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni; wyniki Q1 FY27 dopiero 16.12.2026",
+      "as_of": "2026-11-13",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/micron-68-ytd-hbm-demand-185356956.html"},
-        {"label": "Zacks (HBM4 ramp)", "url": "https://www.zacks.com/stock/news/3005885/microns-hbm4-ramp-up-can-higher-pricing-lift-margins-further"}
+        {"label": "Benzinga", "url": "https://www.benzinga.com/quote/MU/charts"},
+        {"label": "Zacks", "url": "https://www.zacks.com/stock/news/2968840/micron-slips-9-in-a-month-is-this-the-right-time-to-buy-mu-stock"}
       ]
     },
     {
@@ -20,27 +35,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Pending przejecie przez Marvell (all-stock) ogloszone ~2 XI = >7d, STALE — sytuacja merger-arb powiazana z kursem MRVL, nie czyste momentum. Wyniki Q1 FY27 z pocz. XI tez >7d. Brak swiezego katalizatora w oknie.",
-      "as_of": "2026-11-28",
+      "headline": "Wyniki Q1 FY27 i fuzja z Marvell z 2-5 listopada - poza oknem 7 dni (nieswieze)",
+      "as_of": "2026-11-05",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "RTTNews (Q1 wyniki/przejecie)", "url": "https://www.rttnews.com/3707237/lumentum-q1-earnings-surges-shares-fall-on-acquisition-news.aspx"},
-        {"label": "AOL/Motley Fool", "url": "https://www.aol.com/finance/why-lumentum-holdings-stock-skyrocketed-002508707.html"}
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "has_catalyst": false,
-      "catalyst_type": "none",
-      "direction": "neutral",
-      "headline": "Q3 FY27 opublikowany ~24 XI (w oknie), ale kierunek/reakcja rynku NIEPOTWIERDZONE >=2 zrodlami — dostepne liczby ($95B backlog, podniesiona prognoza FY27) pochodza z WCZESNIEJSZEGO Q2 FY27, nie z 24 XI. Sentyment ostatnio slaby (AI-trade traci powietrze). Nie traktuje jako zrealizowany katalizator.",
-      "as_of": "2026-11-28",
-      "confidence": 0.3,
-      "source_count": 2,
-      "sources": [
-        {"label": "Zacks Bull of the Day (19 XI)", "url": "https://finviz.com/news/425105/bull-of-the-day-dell-technologies-dell"},
-        {"label": "Constellation Research (Q2 FY27 backlog)", "url": "https://www.constellationr.com/insights/news/dell-technologies-ups-ai-server-shipment-outlook-amid-strong-q3"}
+        {"label": "RTTNews", "url": "https://www.rttnews.com/3707237/lumentum-q1-earnings-surges-shares-fall-on-acquisition-news.aspx"},
+        {"label": "Marvell IR", "url": "https://investor.marvell.com/news-events/ir-calendar/detail/20261102-marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity"}
       ]
     },
     {
@@ -48,13 +49,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego (<=7d) katalizatora; wyniki Q3 FY27 dopiero ~pocz. XII (okno ryzyka). Narracja AI-identity to stary watek, ostatni raport (Q3 FY26) sprzed roku. Nic nowego nie potwierdzone 2 zrodlami.",
-      "as_of": "2026-11-28",
+      "headline": "Wyniki Q3 FY27 dopiero 01.12.2026; ruch z 18.11 to sympatia sektorowa, nie katalizator spolki",
+      "as_of": "2026-11-18",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Barchart", "url": "https://www.barchart.com/story/news/36462278/okta-excuses-to-sell-vs-reasons-to-buy"},
-        {"label": "Yahoo Finance", "url": "https://finance.yahoo.com/news/why-okta-okta-6-9-220911623.html"}
+        {"label": "Finviz", "url": "https://finviz.com/news/413169/okta-to-announce-third-quarter-fiscal-year-2027-financial-results-on-december-1-2026"},
+        {"label": "Trefis", "url": "https://www.trefis.com/stock/okta/articles/626897/why-is-okta-stock-going-up/2026-11-19"}
       ]
     },
     {
@@ -62,13 +63,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Pending przejecie Lumentum (all-stock, ogl. ~2 XI = >7d, STALE). Podniesiona prognoza custom silicon (FY28 ~18B) i umowa z Google to tematy z lata/wczesniej, nie <=7d. Brak swiezego dyskretnego katalizatora w oknie z >=2 zrodlami.",
-      "as_of": "2026-11-28",
+      "headline": "Fuzja z Lumentum (2.11) i wspolpraca z Penguin (16.11) poza oknem 7 dni; wyniki Q3 jeszcze nie ogloszone",
+      "as_of": "2026-11-16",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Nasdaq/Motley Fool (prognoza FY28, Google)", "url": "https://www.nasdaq.com/articles/marvells-big-earnings-win-could-be-start-something-bigger"},
-        {"label": "Zacks (AI capex)", "url": "https://www.zacks.com/stock/news/2988259/mrvl-rides-on-the-ai-capex-wave-whats-ahead-for-investors"}
+        {"label": "Motley Fool", "url": "https://fool.com/investing/2026/11/16/why-marvell-stock-is-down-today"},
+        {"label": "Marvell IR", "url": "https://investor.marvell.com/news-events/ir-calendar/detail/20261102-marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity"}
       ]
     }
   ]

@@ -1,26 +1,8 @@
 {
-  "generated": "2026-11-28",
-  "note": "Sprawdzono insiderow/kongres/13F (OpenInsider, QuiverQuant, Benzinga, Kadoa, StockCircle, AltIndex, TipRanks, EarningsWhispers) dla 5 tickerow (MU/LITE/DELL/OKTA/MRVL). ZADEN nie ma SWIEZEGO (<=7d) klastra KUPNA insiderow: MU per saldo sprzedajacy (~45M sprzedazy Q2, kupno dyrektora z I 2026 = stare), OKTA kupno dyrektora 267k vs sprzedaze 1.2M w Q2, MRVL 0 kupujacych / 3 sprzedajacych w 90d (ostatnie kupno CEO IX 2025), DELL i LITE brak istotnych danych insiderow. Transakcje kongresu dla MU/DELL/MRVL istnieja, ale z I-VII 2026 (stare, mieszane). 13F Q3 niepotwierdzone. Brak swiezej sprzedazy klastrowej -> cluster_sell=false dla wszystkich, by nie wywolac falszywego HARD_BLOCK. price_vs_52wh_pct=0 (zrodla cen rozbiezne, nie fabrykuje). Wynik: NEUTRAL dla wszystkich 5.",
-  "insiders": {
-    "MU":   {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false},
-    "LITE": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false},
-    "DELL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false},
-    "OKTA": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false},
-    "MRVL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": 0, "cluster_sell": false}
-  },
-  "funds": {
-    "MU": [],
-    "LITE": [],
-    "DELL": [],
-    "OKTA": [],
-    "MRVL": []
-  },
-  "politicians": {
-    "MU": [],
-    "LITE": [],
-    "DELL": [],
-    "OKTA": [],
-    "MRVL": []
-  },
+  "generated": "2026-11-29",
+  "note": "Brak swiezych klastrow insiderow (OpenInsider), brak konwergencji funduszy (Dataroma), transakcje kongresmenow nieswieze (wiosna/lato 2026). Wszystkie tickery NEUTRAL.",
+  "insiders": {},
+  "funds": {},
+  "politicians": {},
   "sector_exits": []
 }
