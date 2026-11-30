@@ -1,19 +1,19 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "signals": [
     {
       "ticker": "DELL",
       "has_catalyst": true,
       "catalyst_type": "earnings_guidance",
       "direction": "bullish",
-      "headline": "Q3 FY27 duzo powyzej prognoz; backlog AI 132,3 mld, guidance FY27 podniesiony do 202 mld",
+      "headline": "Q3 FY27 (24.11): przychod rekordowy 54,9 mld (+103% r/r), EPS non-GAAP 9,45 (beat 6,55), backlog AI 132,3 mld, prognoza FY27 podniesiona do 202 mld",
       "as_of": "2026-11-24",
       "confidence": 0.9,
       "source_count": 3,
       "sources": [
-        {"label": "Dell 8-K (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"},
-        {"label": "247wallst", "url": "https://247wallst.com/companies/dell/earnings/"},
-        {"label": "investingnews", "url": "https://investingnews.com/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results/"}
+        {"label": "investingnews", "url": "https://investingnews.com/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results/"},
+        {"label": "admiralmarkets", "url": "https://admiralmarkets.com/analytics/traders-blog/dell-earnings-preview-q3-fiscal-2027"},
+        {"label": "247wallst", "url": "https://247wallst.com/companies/dell/earnings/"}
       ]
     },
     {
@@ -21,12 +21,12 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; wyniki Q1 FY27 dopiero 16.12.2026",
-      "as_of": "2026-11-13",
+      "headline": "Brak swiezego katalizatora spolkowego w oknie 7 dni; wyniki Q1 FY27 dopiero 16.12.2026; ostatnie ruchy to szum sektorowy",
+      "as_of": "2026-11-30",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Benzinga", "url": "https://www.benzinga.com/quote/MU/charts"},
+        {"label": "Fool", "url": "https://www.fool.com/investing/2026/10/28/why-micron-technology-stock-rallied-today/"},
         {"label": "Zacks", "url": "https://www.zacks.com/stock/news/2968840/micron-slips-9-in-a-month-is-this-the-right-time-to-buy-mu-stock"}
       ]
     },
@@ -35,13 +35,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Wyniki Q1 FY27 i fuzja z Marvell z 2-5 listopada - poza oknem 7 dni (nieswieze)",
-      "as_of": "2026-11-05",
+      "headline": "Ostatni material (8-K NPO/CPO win, fuzja z Marvell) z 2.11 - poza oknem 7 dni; brak swiezego katalizatora",
+      "as_of": "2026-11-30",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "RTTNews", "url": "https://www.rttnews.com/3707237/lumentum-q1-earnings-surges-shares-fall-on-acquisition-news.aspx"},
-        {"label": "Marvell IR", "url": "https://investor.marvell.com/news-events/ir-calendar/detail/20261102-marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity"}
+        {"label": "autobound/8-K", "url": "https://www.autobound.ai/companies/lumentum/8-k/lumentum-secures-second-major-npo-cpo-win-with-purchase-0be3108f"},
+        {"label": "RTTNews", "url": "https://www.rttnews.com/3626944/lumentum-gains-after-nvidia-signs-multiyear-strategic-deal-2-bln-investment.aspx"}
       ]
     },
     {
@@ -49,27 +49,27 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Wyniki Q3 FY27 dopiero 01.12.2026; ruch z 18.11 to sympatia sektorowa, nie katalizator spolki",
-      "as_of": "2026-11-18",
+      "headline": "Wyniki Q3 FY27 dopiero 01.12.2026 (jeszcze nieoglozne); rajd z 18.11 to sympatia sektora cyber (Palo Alto), nie katalizator spolki",
+      "as_of": "2026-11-30",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
         {"label": "Finviz", "url": "https://finviz.com/news/413169/okta-to-announce-third-quarter-fiscal-year-2027-financial-results-on-december-1-2026"},
-        {"label": "Trefis", "url": "https://www.trefis.com/stock/okta/articles/626897/why-is-okta-stock-going-up/2026-11-19"}
+        {"label": "parameter.io", "url": "https://parameter.io/okta-stock-jumps-as-cyber-fears-and-palo-alto-results-lift-security-names/"}
       ]
     },
     {
-      "ticker": "MRVL",
+      "ticker": "HPE",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Fuzja z Lumentum (2.11) i wspolpraca z Penguin (16.11) poza oknem 7 dni; wyniki Q3 jeszcze nie ogloszone",
-      "as_of": "2026-11-16",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni; ostatnie materialy (NVIDIA agentic AI, Vultr) z pazdziernika; wyniki Q4 FY26 dopiero na poczatku grudnia",
+      "as_of": "2026-11-30",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Motley Fool", "url": "https://fool.com/investing/2026/11/16/why-marvell-stock-is-down-today"},
-        {"label": "Marvell IR", "url": "https://investor.marvell.com/news-events/ir-calendar/detail/20261102-marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity"}
+        {"label": "HPE Newsroom", "url": "https://www.hpe.com/us/en/newsroom/"},
+        {"label": "HPE IR", "url": "https://investors.hpe.com/?lang=en"}
       ]
     }
   ]

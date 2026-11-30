@@ -1,37 +1,23 @@
 [
   {
-    "ticker": "ASML",
-    "entry_usd": 1325.82,
-    "stop_usd": 1235.25,
-    "target_usd": 1723.566,
+    "ticker": "APA",
+    "entry_usd": 46.87,
+    "stop_usd": 45.17,
+    "target_usd": 60.931,
     "score": 8.0
   },
   {
-    "ticker": "TSM",
-    "entry_usd": 353.34,
-    "stop_usd": 325.07,
-    "target_usd": 459.342,
+    "ticker": "CVX",
+    "entry_usd": 213.51,
+    "stop_usd": 208.76,
+    "target_usd": 277.563,
     "score": 7.7
   },
   {
-    "ticker": "ARM",
-    "entry_usd": 171.55,
-    "stop_usd": 157.83,
-    "target_usd": 223.015,
+    "ticker": "BKR",
+    "entry_usd": 48.01,
+    "stop_usd": 46.39,
+    "target_usd": 62.413,
     "score": 7.4
-  },
-  {
-    "ticker": "SAP",
-    "entry_usd": 213.65,
-    "stop_usd": 205.14,
-    "target_usd": 277.745,
-    "score": 7.1
-  },
-  {
-    "ticker": "MSTR",
-    "entry_usd": 81.62,
-    "stop_usd": 75.09,
-    "target_usd": 106.106,
-    "score": 6.8
   }
 ]
