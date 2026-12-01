@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30",
-  "note": "Brak swiezych klastrow insiderow (OpenInsider) na DELL/HPE/MU/OKTA/LITE w oknie; brak konwergencji funduszy 13F (Dataroma); brak swiezych transakcji kongresmenow. Silnik smart-money w biegu bota potwierdzil live: OpenInsider strona OK, brak transakcji w oknie. Wszystkie tickery NEUTRAL.",
+  "generated": "2026-12-01",
+  "note": "Brak swiezych klastrow zakupow insiderow (OpenInsider) na MU/LITE/OKTA/DELL/MPC w oknie. MU: insiderzy w listopadzie sprzedawali w ramach 10b5-1, zero zakupow na otwartym rynku. DELL: pojedyncza niewielka sprzedaz (~0,77 mln) w listopadzie, brak zakupow. OKTA: ostatni zakup insidera (dyr. Schellhase) z kwietnia 2026 - stary. LITE/MPC: brak swiezych transakcji insiderow. Brak konwergencji funduszy 13F (Dataroma). Brak swiezych transakcji kongresmenow. Silnik smart-money w biegu bota potwierdzil live: OpenInsider strona OK, brak transakcji w oknie. Wszystkie tickery NEUTRAL.",
   "insiders": {},
   "funds": {},
   "politicians": {},
