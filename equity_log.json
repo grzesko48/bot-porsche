@@ -425,5 +425,12 @@
     "spy_price_usd": 733.4775,
     "fx_rate": 4.1,
     "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "equity_pln": 1595.38,
+    "spy_price_usd": 738.95,
+    "fx_rate": 4.08,
+    "note": ""
   }
 ]
