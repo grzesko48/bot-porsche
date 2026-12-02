@@ -1,23 +1,23 @@
 [
   {
-    "ticker": "APA",
-    "entry_usd": 46.87,
-    "stop_usd": 45.17,
-    "target_usd": 60.931,
+    "ticker": "COP",
+    "entry_usd": 140.52,
+    "stop_usd": 136.9,
+    "target_usd": 182.676,
     "score": 8.0
   },
   {
     "ticker": "CVX",
-    "entry_usd": 213.51,
-    "stop_usd": 208.76,
-    "target_usd": 277.563,
+    "entry_usd": 215.78,
+    "stop_usd": 210.93,
+    "target_usd": 280.514,
     "score": 7.7
   },
   {
     "ticker": "BKR",
-    "entry_usd": 48.01,
-    "stop_usd": 46.39,
-    "target_usd": 62.413,
+    "entry_usd": 49.5,
+    "stop_usd": 47.96,
+    "target_usd": 64.35,
     "score": 7.4
   }
 ]

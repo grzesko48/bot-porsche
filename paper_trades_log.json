@@ -1978,5 +1978,49 @@
     "value_pln": 3400.0,
     "pnl_pln": 0.0,
     "reason": "wejście (sleeve, score 6.0)"
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "SELL",
+    "shares": 1126.1324,
+    "price_usd": 0.86,
+    "value_pln": 3951.83,
+    "pnl_pln": -470.49,
+    "reason": "stop trafiony (zwrot -10.6%)"
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "BUY",
+    "shares": 1266.3827,
+    "price_usd": 0.86,
+    "value_pln": 4444.0,
+    "pnl_pln": 0.0,
+    "reason": "wejście (sleeve, score 6.6)"
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "SELL",
+    "shares": 1266.3827,
+    "price_usd": 0.85,
+    "value_pln": 4365.98,
+    "pnl_pln": -78.02,
+    "reason": "stop trafiony (zwrot -1.8%)"
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "BUY",
+    "shares": 1289.0126,
+    "price_usd": 0.85,
+    "value_pln": 4444.0,
+    "pnl_pln": 0.0,
+    "reason": "wejście (sleeve, score 6.6)"
   }
 ]
