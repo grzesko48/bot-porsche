@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T19:18",
+  "generated": "2026-12-02T19:20",
   "freshness_days": 7,
   "instruction": "Dla każdego tickera sprawdź przez web_search świeże (<=7 dni) newsy. Oceń czy jest ISTOTNY katalizator (kontrakt, przejęcie/fuzja, zmiana prognoz, premiera produktu, decyzja regulatora, ważna rekomendacja). Szum PR/marketing = has_catalyst:false. Wymagaj >=2 niezależnych źródeł dla has_catalyst:true. Świeżość ponad pamięć: TYLKO to, co znajdziesz teraz.",
   "schema_example": {
@@ -20,28 +20,28 @@
   },
   "tickers": [
     {
-      "ticker": "LITE",
-      "name": "LITE",
+      "ticker": "MRNA",
+      "name": "MRNA",
       "sector": ""
     },
     {
-      "ticker": "MU",
-      "name": "MU",
+      "ticker": "MPC",
+      "name": "MPC",
       "sector": ""
     },
     {
-      "ticker": "OKTA",
-      "name": "OKTA",
+      "ticker": "ILMN",
+      "name": "ILMN",
       "sector": ""
     },
     {
-      "ticker": "DELL",
-      "name": "DELL",
+      "ticker": "VLO",
+      "name": "VLO",
       "sector": ""
     },
     {
-      "ticker": "HPE",
-      "name": "HPE",
+      "ticker": "CRL",
+      "name": "CRL",
       "sector": ""
     }
   ]
