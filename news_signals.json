@@ -1,46 +1,18 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-04",
   "signals": [
     {
       "ticker": "MRNA",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; ostatni material to zgoda FDA na szczepionke grypowa mRNA-1010 (sierpien 2026) - poza oknem; biezace newsy to szum",
-      "as_of": "2026-12-02",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni (27.11-04.12); najnowsze materialy to zgoda FDA na szczepionke grypowa mFLUSIVA/mRNA-1010 (sierpien 2026) oraz Analyst Day (podniesienie guidance 15-25%) - poza oknem; biezace newsy to szum",
+      "as_of": "2026-12-04",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "CIDRAP", "url": "https://www.cidrap.umn.edu/influenza-vaccines/double-reverse-fda-now-says-it-will-review-moderna-s-mrna-flu-vaccine"},
-        {"label": "AJMC", "url": "https://www.ajmc.com/view/fda-approves-moderna-s-mrna-flu-vaccine-after-phase-3-success"}
-      ]
-    },
-    {
-      "ticker": "MPC",
-      "has_catalyst": false,
-      "catalyst_type": "none",
-      "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; dezinwestycja rafinerii MN/ND (3,45 mld) oglozona wczesniej; ostatni ruch insidera to sprzedaz 13.11.2026",
-      "as_of": "2026-12-02",
-      "confidence": 0.3,
-      "source_count": 2,
-      "sources": [
-        {"label": "Finviz/MPC divest", "url": "https://finviz.com/news/413992/marathon-petroleum-corp-to-divest-minnesota-and-north-dakota-refineries-mplx-lp-to-divest-related-midstream-assets"},
-        {"label": "Kalkine (sell 13.11)", "url": "https://kalkine.com/news/announcements/henschen-sells-2285-mpc-shares-at-410635"}
-      ]
-    },
-    {
-      "ticker": "ILMN",
-      "has_catalyst": false,
-      "catalyst_type": "none",
-      "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; insiderzy netto sprzedaja (ok. 593 mln w 12 mies.), jedyny zakup to drobny director (Gottlieb) z lutego 2026 - poza oknem",
-      "as_of": "2026-12-02",
-      "confidence": 0.3,
-      "source_count": 2,
-      "sources": [
-        {"label": "massive.com ILMN", "url": "https://massive.com/quote/ilmn/insider-trading"},
-        {"label": "earningswhispers ILMN", "url": "https://earningswhispers.com/whales/ILMN/insiders"}
+        {"label": "AJMC (FDA flu approval, sierpien)", "url": "https://www.ajmc.com/view/fda-approves-moderna-s-mrna-flu-vaccine-after-phase-3-success"},
+        {"label": "Fortune (Moderna tag, brak swiezych)", "url": "https://fortune.com/tag/moderna"}
       ]
     },
     {
@@ -48,13 +20,41 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; zakup rafinerii w Houston (320,5 mln, zamkniecie ~koniec 2026) oglozono wczesniej; wyniki Q3 juz zaraportowane",
-      "as_of": "2026-12-02",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni; wyniki Q3 2026 (22.10, EPS 23.89 USD) i zakup terenu rafinerii Houston (320,5 mln) oglozone wczesniej; dywidenda 1,20 USD (record 24.11) rutynowa - poza oknem/szum",
+      "as_of": "2026-12-04",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Zacks VLO Houston", "url": "https://zacks.com/stock/news/3022990/valero-s-320-5m-houston-refinery-deal-a-growth-catalyst-for-vlo"},
-        {"label": "RTTNews VLO", "url": "https://www.rttnews.com/companies/15047/valero-energy-corp-vlo"}
+        {"label": "FinancialContent (Q3 2026 wyniki)", "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"},
+        {"label": "Quartr (VLO Q3 2026)", "url": "https://quartr.com/events/valero-energy-corporation-vlo-q3-2026_3sVQokDA"}
+      ]
+    },
+    {
+      "ticker": "MPC",
+      "has_catalyst": false,
+      "catalyst_type": "none",
+      "direction": "neutral",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni; sprzedaz rafinerii St. Paul Park/Mandan do CVR Energy (4,2 mld) i wyniki Q3 2026 (03.11, EPS 26.59 USD, +10% dywidenda) oglozone wczesniej - poza oknem",
+      "as_of": "2026-12-04",
+      "confidence": 0.3,
+      "source_count": 2,
+      "sources": [
+        {"label": "Finviz (divest MN/ND refineries)", "url": "https://finviz.com/news/413992/marathon-petroleum-corp-to-divest-minnesota-and-north-dakota-refineries-mplx-lp-to-divest-related-midstream-assets"},
+        {"label": "Finviz (Q3 2026 wyniki)", "url": "https://finviz.com/news/414014/marathon-petroleum-corp-reports-third-quarter-2026-results"}
+      ]
+    },
+    {
+      "ticker": "CNC",
+      "has_catalyst": false,
+      "catalyst_type": "none",
+      "direction": "neutral",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni; kara CMS 380.785 USD (01.05.2026) i reafirmacja guidance 2026 (luty) poza oknem; utrzymujaca sie niepewnosc stawek Medicaid to tlo, nie swiezy katalizator",
+      "as_of": "2026-12-04",
+      "confidence": 0.3,
+      "source_count": 2,
+      "sources": [
+        {"label": "CMS (kara 01.05.2026)", "url": "https://www.cms.gov/files/document/centenecmp05012026.pdf"},
+        {"label": "Centene IR (guidance archiwum)", "url": "https://investors.centene.com/"}
       ]
     },
     {
@@ -62,13 +62,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; ostatnie materialy (przejecia K.F./PathoQuest, dezinwestycje CDMO, guidance) ze stycznia-lutego i Q1 2026 - poza oknem",
-      "as_of": "2026-12-02",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni; przejecia K.F./PathoQuest (styczen), dezinwestycje CDMO/Cell Solutions (luty, zamkniete 06.05) i wyniki Q1 2026 (EPS non-GAAP 2.06) - wszystko poza oknem",
+      "as_of": "2026-12-04",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "criver IR updates", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-business-updates"},
-        {"label": "criver Q1 2026", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-announces-first-quarter-2026-results"}
+        {"label": "criver IR (business updates)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-business-updates"},
+        {"label": "criver IR (Q1 2026 wyniki)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-announces-first-quarter-2026-results"}
       ]
     }
   ]
