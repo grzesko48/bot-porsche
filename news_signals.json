@@ -1,32 +1,18 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-07",
   "signals": [
     {
       "ticker": "MRNA",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni (27.11-04.12); najnowsze materialy to zgoda FDA na szczepionke grypowa mFLUSIVA/mRNA-1010 (sierpien 2026) oraz Analyst Day (podniesienie guidance 15-25%) - poza oknem; biezace newsy to szum",
-      "as_of": "2026-12-04",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni (30.11-07.12). Najnowsze materialy poza oknem: Q3 2026 (rev 1,3 mld, EPS 0,38), aprobata FDA mFLUSIVA (sierpien), umowa z Meksykiem (luty). Prezentacja mRNA-2808 na ASH dopiero 12.12 - przyszla, nie katalizator. Biezace newsy to szum.",
+      "as_of": "2026-12-07",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "AJMC (FDA flu approval, sierpien)", "url": "https://www.ajmc.com/view/fda-approves-moderna-s-mrna-flu-vaccine-after-phase-3-success"},
+        {"label": "Biospace (Moderna Q3 2026 results)", "url": "https://biospace.com/press-releases/moderna-reports-third-quarter-2026-financial-results-and-provides-business-updates"},
         {"label": "Fortune (Moderna tag, brak swiezych)", "url": "https://fortune.com/tag/moderna"}
-      ]
-    },
-    {
-      "ticker": "VLO",
-      "has_catalyst": false,
-      "catalyst_type": "none",
-      "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; wyniki Q3 2026 (22.10, EPS 23.89 USD) i zakup terenu rafinerii Houston (320,5 mln) oglozone wczesniej; dywidenda 1,20 USD (record 24.11) rutynowa - poza oknem/szum",
-      "as_of": "2026-12-04",
-      "confidence": 0.3,
-      "source_count": 2,
-      "sources": [
-        {"label": "FinancialContent (Q3 2026 wyniki)", "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"},
-        {"label": "Quartr (VLO Q3 2026)", "url": "https://quartr.com/events/valero-energy-corporation-vlo-q3-2026_3sVQokDA"}
       ]
     },
     {
@@ -34,13 +20,27 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; sprzedaz rafinerii St. Paul Park/Mandan do CVR Energy (4,2 mld) i wyniki Q3 2026 (03.11, EPS 26.59 USD, +10% dywidenda) oglozone wczesniej - poza oknem",
-      "as_of": "2026-12-04",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Sprzedaz rafinerii St. Paul Park/Mandan do CVR Energy (4,2 mld, zamkniecie do konca roku) oraz wyniki Q3 2026 ogloszone wczesniej - poza oknem. Zamkniecie transakcji oczekiwane, lecz to nie swiezy news.",
+      "as_of": "2026-12-07",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Finviz (divest MN/ND refineries)", "url": "https://finviz.com/news/413992/marathon-petroleum-corp-to-divest-minnesota-and-north-dakota-refineries-mplx-lp-to-divest-related-midstream-assets"},
-        {"label": "Finviz (Q3 2026 wyniki)", "url": "https://finviz.com/news/414014/marathon-petroleum-corp-reports-third-quarter-2026-results"}
+        {"label": "OGJ (CVR nabywa rafinerie MPC za 4,2 mld)", "url": "https://ogj.com/general-interest/companies/news/55416182/cvr-energy-to-acquire-midcontinent-refineries-from-marathon-petroleum-in-42-billion-deal"},
+        {"label": "Finviz (MPC Q3 2026 wyniki)", "url": "https://finviz.com/news/414014/marathon-petroleum-corp-reports-third-quarter-2026-results"}
+      ]
+    },
+    {
+      "ticker": "VLO",
+      "has_catalyst": false,
+      "catalyst_type": "none",
+      "direction": "neutral",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Zakup terenu rafinerii Houston (320,5 mln, 8-K 30.10) i wyniki Q3 2026 (EPS 23,89 USD) poza oknem. Konsensus EPS 2026 bez zmian w ostatnim tygodniu.",
+      "as_of": "2026-12-07",
+      "confidence": 0.3,
+      "source_count": 2,
+      "sources": [
+        {"label": "Zacks (Houston refinery deal, growth catalyst)", "url": "https://zacks.com/stock/news/3022990/valero-s-320-5m-houston-refinery-deal-a-growth-catalyst-for-vlo"},
+        {"label": "Zacks (VLO to acquire Houston site, 165k bpd restart)", "url": "https://zacks.com/stock/news/3022133/valero-to-acquire-houston-refining-site-plans-165-000-bpd-restart"}
       ]
     },
     {
@@ -48,13 +48,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; kara CMS 380.785 USD (01.05.2026) i reafirmacja guidance 2026 (luty) poza oknem; utrzymujaca sie niepewnosc stawek Medicaid to tlo, nie swiezy katalizator",
-      "as_of": "2026-12-04",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Wyniki Q3 2026 (27.10, EPS 0,58, podniesiony floor adj EPS >5,20) i guidance luty poza oknem. Niepewnosc stawek Medicaid to tlo, nie swiezy katalizator.",
+      "as_of": "2026-12-07",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "CMS (kara 01.05.2026)", "url": "https://www.cms.gov/files/document/centenecmp05012026.pdf"},
-        {"label": "Centene IR (guidance archiwum)", "url": "https://investors.centene.com/"}
+        {"label": "EarningsWhispers (CNC Q3 2026 EPS)", "url": "https://www.earningswhispers.com/epsdetails/CNC/202609"},
+        {"label": "Centene IR (2025 wyniki + guidance 2026)", "url": "https://investors.centene.com/2026-02-06-CENTENE-CORPORATION-REPORTS-2025-RESULTS-AND-ANNOUNCES-2026-GUIDANCE"}
       ]
     },
     {
@@ -62,13 +62,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni; przejecia K.F./PathoQuest (styczen), dezinwestycje CDMO/Cell Solutions (luty, zamkniete 06.05) i wyniki Q1 2026 (EPS non-GAAP 2.06) - wszystko poza oknem",
-      "as_of": "2026-12-04",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Przejecia K.F./PathoQuest (styczen), dezinwestycje Discovery EU/CDMO/Cell Solutions (luty, domkniecie Q2) i zaktualizowany guidance non-GAAP EPS 10,80-11,30 - wszystko poza oknem.",
+      "as_of": "2026-12-07",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "criver IR (business updates)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-business-updates"},
-        {"label": "criver IR (Q1 2026 wyniki)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-announces-first-quarter-2026-results"}
+        {"label": "criver IR (business updates, przejecia)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-business-updates"},
+        {"label": "criver IR (update planned divestitures)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-update-planned-divestitures/"}
       ]
     }
   ]

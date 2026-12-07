@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04",
-  "note": "Brak swiezych klastrow insiderow (OpenInsider) na MRNA/VLO/MPC/CNC/CRL w oknie 7 dni (27.11-04.12). MRNA: 0 kupujacych / net sprzedaz w 90 dni. CNC: zakupy insiderow (London, Lynn, Samuels) ze stycznia 2026 i 2024 - poza oknem. VLO/MPC/CRL: brak swiezych transakcji w oknie. Brak konwergencji funduszy 13F (Dataroma). Brak swiezych transakcji kongresmenow w oknie. Silnik smart-money w biegu bota (pass 1) potwierdzil live NEUTRAL dla realnych kandydatow (BKR/CVX/COP/DVN/FANG): OpenInsider strona OK, brak transakcji w oknie. Wszystkie tickery NEUTRAL.",
+  "generated": "2026-12-07",
+  "note": "Brak swiezych klastrow insiderow (OpenInsider/EarningsWhispers) na MRNA/MPC/VLO/CNC/CRL w oknie 7 dni (30.11-07.12). MRNA: 0 kupujacych w 30/90 dni, sami sprzedajacy (zakupy Hoge/Mock/Klinger z wrzesnia poza oknem). MPC: 0 zakupow, sprzedaz Henschen (sierpien). VLO: 0 USD zakupow insiderow w 12 mies, sprzedaz wrzesien. CNC: brak zakupow w oknie, ostatni trade maj 2026 (grant), zakupy insiderow 2024-2025 poza oknem. CRL: 0 kupujacych w 30/90 dni, ostatni zakup open-market marzec 2026, reszta sprzedaz. Brak konwergencji funduszy 13F (Dataroma) i brak swiezych transakcji kongresmenow w oknie. Silnik smart-money w biegu bota (pass 1) potwierdzil live NEUTRAL dla realnych kandydatow energetycznych (APA/BKR/CVX/COP/DVN): OpenInsider strona OK, brak transakcji w oknie. Wszystkie tickery NEUTRAL.",
   "insiders": {},
   "funds": {},
   "politicians": {},
