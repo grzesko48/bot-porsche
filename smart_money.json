@@ -1,6 +1,7 @@
 {
-  "generated": "2026-12-07",
-  "note": "Brak swiezych klastrow insiderow (OpenInsider/EarningsWhispers) na MRNA/MPC/VLO/CNC/CRL w oknie 7 dni (30.11-07.12). MRNA: 0 kupujacych w 30/90 dni, sami sprzedajacy (zakupy Hoge/Mock/Klinger z wrzesnia poza oknem). MPC: 0 zakupow, sprzedaz Henschen (sierpien). VLO: 0 USD zakupow insiderow w 12 mies, sprzedaz wrzesien. CNC: brak zakupow w oknie, ostatni trade maj 2026 (grant), zakupy insiderow 2024-2025 poza oknem. CRL: 0 kupujacych w 30/90 dni, ostatni zakup open-market marzec 2026, reszta sprzedaz. Brak konwergencji funduszy 13F (Dataroma) i brak swiezych transakcji kongresmenow w oknie. Silnik smart-money w biegu bota (pass 1) potwierdzil live NEUTRAL dla realnych kandydatow energetycznych (APA/BKR/CVX/COP/DVN): OpenInsider strona OK, brak transakcji w oknie. Wszystkie tickery NEUTRAL.",
+  "generated": "2026-12-08",
+  "window": "2026-12-01..2026-12-08",
+  "note": "Brak swiezych klastrow smart-money w oknie 7 dni (01-08.12.2026) dla MRNA/CRL/MPC/VLO/APA. MRNA: 0 kupujacych insiderow w 30/90 dni, same sprzedaze (prezydent Hoge ~220 mln USD 03.12 wg planu 10b5-1 z 15.06 - transakcja zaplanowana, nie konwikcja; director Afeyan darowizna 59 765 akcji 04.12). CRL/MPC/VLO/APA: brak zakupow insiderow open-market w oknie. Kongres: MPC - Rep. Taylor serie drobnych SPRZEDAZY (ostatnie lipiec/pazdziernik 2026, poza oknem); VLO - transakcje z 2025; APA - Rep. Cisneros sprzedaz 13.02.2026 (poza oknem). Brak swiezych zakupow kongresmenow. 13F/Dataroma: dostepne tylko dane Q2 2026 (VLO: 8 funduszy zwiekszylo w Q2), brak swiezej konwergencji Q3 w oknie. Silnik smart-money w biegu bota (pass 1, live) potwierdzil NEUTRAL dla realnych kandydatow energetycznych (APA/BKR/CVX/COP/DVN): OpenInsider strona OK, brak transakcji w oknie. Wszystkie tickery NEUTRAL.",
   "insiders": {},
   "funds": {},
   "politicians": {},
