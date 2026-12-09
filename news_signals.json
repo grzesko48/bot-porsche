@@ -1,20 +1,19 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "freshness_days": 7,
-  "window": "2026-12-01..2026-12-08",
+  "window": "2026-12-02..2026-12-09",
   "signals": [
     {
       "ticker": "MRNA",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Najnowsze istotne materialy poza oknem: aprobata FDA mRNA grypa mFLUSIVA (sierpien 2026), aktualizacja szczepionek COVID 2026-2027 (27.08.2026). Biezace newsy (05.12 sprzedaz akcji przez prezydenta wg planu 10b5-1) to transakcja insidera, nie katalizator operacyjny. Brak kontraktu/przejecia/zmiany prognoz w oknie.",
-      "as_of": "2026-12-08",
+      "headline": "Brak istotnego operacyjnego katalizatora w oknie 7 dni. Jedyny swiezy material (06.12, pojedyncze zrodlo) to zapowiedz zlozenia wniosku o personalizowana szczepionke na czerniaka intismeran (z Merck) do konca grudnia - zdarzenie PRZYSZLE, nie fakt. W tle ryzyko: FDA uruchomila przeglad standardow mRNA. Brak kontraktu/przejecia/zmiany prognoz w oknie; <2 niezaleznych zrodel dla konkretnego katalizatora.",
+      "as_of": "2026-12-09",
       "confidence": 0.3,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        {"label": "BioSpace (Moderna updated 2026-2027 COVID vaccines, 27.08)", "url": "https://www.biospace.com/press-releases/moderna-receives-u-s-fda-approval-for-updated-2026-2027-covid-19-vaccines"},
-        {"label": "FiercePharma (mFLUSIVA FDA nod, sierpien 2026)", "url": "https://www.fiercepharma.com/pharma/modernas-mrna-flu-shot-mflusiva-snags-fda-nod-after-refusal-file-imbroglio"}
+        {"label": "Tikr (FDA review mRNA standards + melanoma filing plan, 06.12.2026)", "url": "https://www.tikr.com/blog/warning-for-moderna-trumps-fda-launches-a-review-of-mrna-standards-as-it-prepares-a-melanoma-vaccine-filing"}
       ]
     },
     {
@@ -22,55 +21,55 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Istotne wydarzenia poza oknem: przejecie K.F. (Cambodia) ~510 mln USD (12.01.2026), opcja na PathoQuest, sprzedaz biznesow CDMO/Cell Solutions i aktualizacja prognozy non-GAAP EPS 10,80-11,30 (25.02.2026). Nic nowego 01-08.12.",
-      "as_of": "2026-12-08",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Istotne zdarzenia poza oknem: przejecie K.F. (Cambodia) i opcja PathoQuest (styczen 2026), dywestycje CDMO/Cell Solutions + prognoza non-GAAP EPS 10,80-11,30 (luty 2026), wyniki Q1 (995,8 mln USD przychodow). Nic nowego 02-09.12.",
+      "as_of": "2026-12-09",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "BusinessWire (Charles River Business Updates, styczen 2026)", "url": "https://www.businesswire.com/news/home/20260112549794/en/Charles-River-Laboratories-Provides-Business-Updates"},
-        {"label": "Charles River IR (planned divestitures update, luty 2026)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-update-planned-divestitures/"}
+        {"label": "Charles River IR (business updates)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-business-updates"},
+        {"label": "Charles River IR (Q1 2026 results)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-announces-first-quarter-2026-results"}
       ]
     },
     {
-      "ticker": "MPC",
+      "ticker": "VTRS",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Dywestycje rafinerii Minnesota/North Dakota (3,45 mld USD) + aktywa midstream MPLX (750 mln) oraz sprzedaz rafinerii Mid-Continent do CVR Energy (4,2 mld) ogloszone wczesniej w 2026 - poza oknem. Brak nowego newsu 01-08.12.",
-      "as_of": "2026-12-08",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Wyniki Q3 2026 (05.11, poza oknem): przychody 3,75 mld USD, podniesiono srodki widelek prognoz 2026; przejecie Pacira BioSciences mialo zamknac sie do konca listopada (brak potwierdzenia zamkniecia). Aprobaty RYZUMVI (USA) i WAKIX (Japonia) wczesniej. Nic nowego 02-09.12.",
+      "as_of": "2026-12-09",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Finviz (MPC divest Minnesota/North Dakota refineries)", "url": "https://finviz.com/news/413992/marathon-petroleum-corp-to-divest-minnesota-and-north-dakota-refineries-mplx-lp-to-divest-related-midstream-assets"},
-        {"label": "Zacks (MPC Gulf Coast focus / CVR 4,2 mld)", "url": "https://zacks.com/stock/news/3024690/can-mpc-s-gulf-coast-focus-fuel-stronger-future-refining-returns"}
+        {"label": "Morningstar/PR Newswire (Viatris Q3 2026 results, 05.11.2026)", "url": "https://www.morningstar.com/news/pr-newswire/20261105ne89310/viatris-reports-third-quarter-2026-financial-results"},
+        {"label": "Finviz (Viatris Q3 2026 results)", "url": "https://finviz.com/news/416665/viatris-reports-third-quarter-2026-financial-results"}
       ]
     },
     {
-      "ticker": "VLO",
+      "ticker": "RVTY",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Prognoza 2Q26/2026 z calla 30.04.2026 (nizszy przerob Gulf Coast/West Coast, capex 1,7 mld), podwyzka dywidendy o 6% do 1,20 USD (29.01.2026), projekt St. Charles FCC w 2H2026 - wszystko poza oknem. Nic nowego 01-08.12.",
-      "as_of": "2026-12-08",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Prognoza 2026 (z wynikow Q4 2025, 02.02.2026): przychody 2,96-2,99 mld USD, organiczny wzrost 2-3%, adj. EPS 5,35-5,45. Przejecie ACD/Labs zamkniete w polowie stycznia; przejecie Human Cell Design oczekiwane w Q4 2026 (brak potwierdzenia zamkniecia). Nic nowego 02-09.12.",
+      "as_of": "2026-12-09",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Valero 1Q26 Guidance (q4cdn)", "url": "https://s23.q4cdn.com/587626645/files/doc_earnings/2026/q1/generic/VLO-Guidance-1Q26.pdf"},
-        {"label": "SeekingAlpha (Valero Q4 2025 / FY results, 29.01.2026)", "url": "https://seekingalpha.com/pr/20380504"}
+        {"label": "BusinessWire (Revvity Q4/FY2025 results + 2026 outlook, 02.02.2026)", "url": "https://www.businesswire.com/news/home/20260202166709/en/Revvity-Announces-Financial-Results-for-the-Fourth-Quarter-and-Full-Year-of-2025"},
+        {"label": "Zacks (Revvity to acquire Human Cell Design)", "url": "https://www.zacks.com/stock/news/2988527/revvity-to-acquire-human-cell-design-to-boost-metabolic-discovery"}
       ]
     },
     {
-      "ticker": "APA",
+      "ticker": "ILMN",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Wyniki Q3 2026 ogloszone 04.11.2026 (poza oknem 7 dni). Program capex USA 1,3 mld na 2026, GranMorgu w Surinamie z celem first oil mid-2028, cel redukcji kosztow run-rate 450 mln na koniec 2026 - z wczesniejszych materialow. Nic nowego 01-08.12.",
-      "as_of": "2026-12-08",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Najnowszy material 09.11 (poza oknem): early-access program MRD/tumor evolution. Wyniki Q3 2026 (29.10): przychody 1,13 mld USD, podniesiona prognoza FY 4,64-4,66 mld. Zamkniecie przejecia SomaLogic (30.01.2026), refundacja CMS dla TruSight Oncology. Nic nowego 02-09.12.",
+      "as_of": "2026-12-09",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Finviz (APA Q3 2026 results, 04.11.2026)", "url": "https://finviz.com/news/415994/apa-corporation-announces-third-quarter-2026-financial-and-operational-results"},
-        {"label": "APA Investor Relations (news releases)", "url": "https://investor.apacorp.com/news-releases/news-release-details/apa-corporation-announces-second-quarter-2026-financial-and"}
+        {"label": "Illumina News Center (MRD early access, 09.11.2026)", "url": "https://www.illumina.com/company/news-center/press-releases/2026/29361.html"},
+        {"label": "Illumina News Center (press releases index)", "url": "https://www.illumina.com/company/news-center/press-releases.html"}
       ]
     }
   ]
