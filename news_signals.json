@@ -1,19 +1,20 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-11",
   "freshness_days": 7,
-  "window": "2026-12-02..2026-12-09",
+  "window": "2026-12-04..2026-12-11",
   "signals": [
     {
       "ticker": "MRNA",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak istotnego operacyjnego katalizatora w oknie 7 dni. Jedyny swiezy material (06.12, pojedyncze zrodlo) to zapowiedz zlozenia wniosku o personalizowana szczepionke na czerniaka intismeran (z Merck) do konca grudnia - zdarzenie PRZYSZLE, nie fakt. W tle ryzyko: FDA uruchomila przeglad standardow mRNA. Brak kontraktu/przejecia/zmiany prognoz w oknie; <2 niezaleznych zrodel dla konkretnego katalizatora.",
-      "as_of": "2026-12-09",
+      "headline": "Brak swiezego istotnego katalizatora operacyjnego w oknie 7 dni. W tle overhang regulacyjny: FDA prowadzi przeglad standardow mRNA (start od szczepionek COVID). Planowany filing personalizowanej szczepionki na czerniaka intismeran (z Merck) do konca grudnia - zdarzenie PRZYSZLE, nie fakt. Wczesniej (poza oknem) FDA odmowila przyjecia wniosku o szczepionke na gryppe. Brak kontraktu/przejecia/zmiany prognoz w oknie.",
+      "as_of": "2026-12-11",
       "confidence": 0.3,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        {"label": "Tikr (FDA review mRNA standards + melanoma filing plan, 06.12.2026)", "url": "https://www.tikr.com/blog/warning-for-moderna-trumps-fda-launches-a-review-of-mrna-standards-as-it-prepares-a-melanoma-vaccine-filing"}
+        {"label": "TIKR (FDA review mRNA standards + melanoma filing plan, 06.12.2026)", "url": "https://www.tikr.com/blog/warning-for-moderna-trumps-fda-launches-a-review-of-mrna-standards-as-it-prepares-a-melanoma-vaccine-filing"},
+        {"label": "Bloomberg Law (FDA refuses flu shot review)", "url": "https://news.bloomberglaw.com/health-law-and-business/fda-refuses-to-review-modernas-flu-vaccine-in-latest-setback"}
       ]
     },
     {
@@ -21,13 +22,27 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Istotne zdarzenia poza oknem: przejecie K.F. (Cambodia) i opcja PathoQuest (styczen 2026), dywestycje CDMO/Cell Solutions + prognoza non-GAAP EPS 10,80-11,30 (luty 2026), wyniki Q1 (995,8 mln USD przychodow). Nic nowego 02-09.12.",
-      "as_of": "2026-12-09",
+      "headline": "W oknie tylko zdarzenia kapitalowe, nie operacyjne: amendment facility kredytowej (04.12, maturity do 2031) oraz wycena/zamkniecie emisji obligacji zamiennych 0,50% na 1 mld USD due 2032 (closing ok. 10.12, cap price 602 USD, +75% do ceny z 07.12). Finansowanie = brak katalizatora z listy (kontrakt/przejecie/guidance/regulator); konwertyble to overhang rozwodnieniowy, nie sygnal bullish. Konferencja Evercore 02.12. Prognozy bez zmian od maja 2026.",
+      "as_of": "2026-12-11",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Charles River IR (business updates)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-business-updates"},
-        {"label": "Charles River IR (Q1 2026 results)", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-announces-first-quarter-2026-results"}
+        {"label": "Charles River 8-K (credit facility amendment, 04.12.2026)", "url": "https://aktiencheck.de/pflichtmeldungen/us/0000950103-26-018875"},
+        {"label": "BiopharmaWatch (1,0 mld USD convertible senior notes pricing)", "url": "https://www.biopharmawatch.com/news/CRL/charles-river-laboratories-prices-offering-1-0-billion-convertible-senior"}
+      ]
+    },
+    {
+      "ticker": "MPC",
+      "has_catalyst": false,
+      "catalyst_type": "none",
+      "direction": "neutral",
+      "headline": "Brak swiezego katalizatora w oknie 7 dni. Istotne zdarzenia poza oknem: dywestycja rafinerii St. Paul Park i Mandan + aktywa midstream MPLX za 4,2 mld USD (MPC dostaje 3,45 mld), zamkniecie planowane na koniec 2026; wyniki Q3 (zysk netto 7,4 mld USD / 26,59 USD na akcje), +10% dywidendy. Nic nowego operacyjnego 04-11.12.",
+      "as_of": "2026-12-11",
+      "confidence": 0.3,
+      "source_count": 2,
+      "sources": [
+        {"label": "MPC Q3 2026 results (Finviz)", "url": "https://finviz.com/news/414014/marathon-petroleum-corp-reports-third-quarter-2026-results"},
+        {"label": "Webull (MPC/MPLX refinery + midstream divestiture)", "url": "https://www.webull.com/news/15859611167319040"}
       ]
     },
     {
@@ -35,41 +50,27 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Wyniki Q3 2026 (05.11, poza oknem): przychody 3,75 mld USD, podniesiono srodki widelek prognoz 2026; przejecie Pacira BioSciences mialo zamknac sie do konca listopada (brak potwierdzenia zamkniecia). Aprobaty RYZUMVI (USA) i WAKIX (Japonia) wczesniej. Nic nowego 02-09.12.",
-      "as_of": "2026-12-09",
+      "headline": "Brak swiezego katalizatora operacyjnego w oknie 7 dni; jedyny element grudniowy to dywidenda 0,12 USD platna 16.12. Poza oknem: wyniki Q3 (05.11, przychody 3,75 mld USD, podniesiono srodki widelek prognoz), aprobaty RYZUMVI (USA) i WAKIX (Japonia), przejecie Pacira BioSciences mialo zamknac sie do konca listopada (brak potwierdzenia zamkniecia). Nic nowego 04-11.12.",
+      "as_of": "2026-12-11",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "Morningstar/PR Newswire (Viatris Q3 2026 results, 05.11.2026)", "url": "https://www.morningstar.com/news/pr-newswire/20261105ne89310/viatris-reports-third-quarter-2026-financial-results"},
-        {"label": "Finviz (Viatris Q3 2026 results)", "url": "https://finviz.com/news/416665/viatris-reports-third-quarter-2026-financial-results"}
+        {"label": "Viatris Q3 2026 results (Morningstar/PR Newswire)", "url": "https://www.morningstar.com/news/pr-newswire/20261105ne89310/viatris-reports-third-quarter-2026-financial-results"},
+        {"label": "Viatris quarterly dividend (StockAnalysis)", "url": "https://stockanalysis.com/news/pr/268928-viatris-announces-quarterly-dividend/"}
       ]
     },
     {
-      "ticker": "RVTY",
+      "ticker": "VLO",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Prognoza 2026 (z wynikow Q4 2025, 02.02.2026): przychody 2,96-2,99 mld USD, organiczny wzrost 2-3%, adj. EPS 5,35-5,45. Przejecie ACD/Labs zamkniete w polowie stycznia; przejecie Human Cell Design oczekiwane w Q4 2026 (brak potwierdzenia zamkniecia). Nic nowego 02-09.12.",
-      "as_of": "2026-12-09",
+      "headline": "Brak swiezego katalizatora operacyjnego w oknie 7 dni; element grudniowy to dywidenda 1,20 USD platna 21.12 (record 24.11). Poza oknem: wyniki Q3 (zysk ~6,8 mld USD / 23,89 USD na akcje), przejecie bylego terenu rafinerii w Houston od spolki LyondellBasell za 320,5 mln USD. Wyniki Q4/FY2026 dopiero 28.01.2027. Nic nowego 04-11.12.",
+      "as_of": "2026-12-11",
       "confidence": 0.3,
       "source_count": 2,
       "sources": [
-        {"label": "BusinessWire (Revvity Q4/FY2025 results + 2026 outlook, 02.02.2026)", "url": "https://www.businesswire.com/news/home/20260202166709/en/Revvity-Announces-Financial-Results-for-the-Fourth-Quarter-and-Full-Year-of-2025"},
-        {"label": "Zacks (Revvity to acquire Human Cell Design)", "url": "https://www.zacks.com/stock/news/2988527/revvity-to-acquire-human-cell-design-to-boost-metabolic-discovery"}
-      ]
-    },
-    {
-      "ticker": "ILMN",
-      "has_catalyst": false,
-      "catalyst_type": "none",
-      "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Najnowszy material 09.11 (poza oknem): early-access program MRD/tumor evolution. Wyniki Q3 2026 (29.10): przychody 1,13 mld USD, podniesiona prognoza FY 4,64-4,66 mld. Zamkniecie przejecia SomaLogic (30.01.2026), refundacja CMS dla TruSight Oncology. Nic nowego 02-09.12.",
-      "as_of": "2026-12-09",
-      "confidence": 0.3,
-      "source_count": 2,
-      "sources": [
-        {"label": "Illumina News Center (MRD early access, 09.11.2026)", "url": "https://www.illumina.com/company/news-center/press-releases/2026/29361.html"},
-        {"label": "Illumina News Center (press releases index)", "url": "https://www.illumina.com/company/news-center/press-releases.html"}
+        {"label": "Valero Q3 2026 results (FinancialContent)", "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"},
+        {"label": "Valero Q4/FY2026 earnings date 28.01.2027 (Finviz)", "url": "https://finviz.com/news/428684/valero-energy-corporation-to-announce-fourth-quarter-and-full-year-2026-earnings-results-on-january-28-2027"}
       ]
     }
   ]

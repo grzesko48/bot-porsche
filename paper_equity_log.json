@@ -558,5 +558,13 @@
     "n_positions": 11,
     "ret_since_start_pct": 6.21,
     "date": "2026-12-09"
+  },
+  {
+    "equity_pln": 102410.67,
+    "cash_pln": 42097.63,
+    "invested_pln": 60313.05,
+    "n_positions": 7,
+    "ret_since_start_pct": 2.41,
+    "date": "2026-12-11"
   }
 ]

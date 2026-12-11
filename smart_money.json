@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09",
-  "window": "2026-12-02..2026-12-09",
-  "note": "Brak swiezych klastrow smart-money (zakupow z konwikcja) w oknie 7 dni dla MRNA/CRL/VTRS/RVTY/ILMN. MRNA: 0 kupujacych insiderow w 30/90 dni; prezydent Stephen Hoge sprzedal ~917 tys. akcji za ~220 mln USD (03.12) wg planu 10b5-1 z 15.06 - transakcja zaplanowana, nie konwikcja; director Noubar Afeyan darowizna 59 765 akcji do DAF (04.12). CRL: ostatni zakup open-market marzec 2026 (LaPlume), ostatnio 6 sprzedajacych (94% planowe); brak swiezych zakupow. VTRS: brak kupna/sprzedazy insiderow w ostatnich 90 dniach (snapshot ~15.12); kongres sell-heavy, ostatnie transakcje poza oknem (gros 2025/1H2026). RVTY: 0 zakupow insiderow open-market w ciagu roku; ostatnia sprzedaz wrzesien 2026 (Vohra); brak kongresu. ILMN: 0 zakupow insiderow w 30/90 dni, przewaga sprzedazy (Meister); kongres mieszany, ostatnie dane do pazdziernika 2026 (sprzedaz Cisneros, alfa 30d -1,01%). 13F/Dataroma: tylko dane kwartalne (Q2/Q3 2026), brak swiezej konwergencji w oknie. Silnik smart-money bota (pass live) potwierdzil NEUTRAL dla realnych kandydatow (OpenInsider: strona OK, brak transakcji w oknie). Wszystkie tickery NEUTRAL.",
+  "generated": "2026-12-11",
+  "window": "2026-12-04..2026-12-11",
+  "note": "Brak swiezych klastrow smart-money (zakupow z konwikcja) w oknie 7 dni dla MRNA/CRL/MPC/VTRS/VLO. OpenInsider: brak transakcji open-market w oknie dla tych tickerow (wpisy Finviz dotyczyly innych emitentow) - zgodne z silnikiem bota (pass live: strona OK, brak transakcji w oknie -> NEUTRAL). Kongres: MPC - Rep. David Taylor historycznie aktywny, ale glownie SPRZEDAZE, ostatnia ~24.07.2026 (poza oknem, sell-heavy, nie bullish); VLO - wzmianka o Rep. Jefferson Shreve bez dat/kwot; MRNA - Ro Khanna w zestawieniu bez kierunku/daty/kwoty; VTRS - brak danych. 13F/Dataroma: tylko dane kwartalne (Q2/Q3 2026), brak swiezej konwergencji w oknie 7 dni. Wszystkie tickery NEUTRAL - brak sygnalu konwikcji ani klastra wyjsc do zablokowania.",
   "insiders": {},
   "funds": {},
   "politicians": {},
