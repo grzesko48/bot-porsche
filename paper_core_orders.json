@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "ticker": "ABBV",
+    "entry_usd": 290.78,
+    "stop_usd": 284.84,
+    "target_usd": 378.014,
+    "score": 8.0
+  },
+  {
+    "ticker": "A",
+    "entry_usd": 176.13,
+    "stop_usd": 170.3,
+    "target_usd": 228.969,
+    "score": 7.7
+  },
+  {
+    "ticker": "ALGN",
+    "entry_usd": 147.63,
+    "stop_usd": 142.33,
+    "target_usd": 191.919,
+    "score": 7.4
+  },
+  {
+    "ticker": "ABT",
+    "entry_usd": 104.1,
+    "stop_usd": 100.61,
+    "target_usd": 135.33,
+    "score": 7.1
+  },
+  {
+    "ticker": "NVO",
+    "entry_usd": 40.67,
+    "stop_usd": 39.65,
+    "target_usd": 52.871,
+    "score": 6.8
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "cash_pln": 42097.62571085927,
+  "cash_pln": 2692.276394814682,
   "start_capital_pln": 100000.0,
   "start_date": "2026-06-16",
   "positions": [
@@ -12,7 +12,7 @@
       "peak_usd": 98.75,
       "stop_usd": 86.9,
       "target_usd": 100.81,
-      "days_held": 42.0,
+      "days_held": 43.0,
       "kind": "INSIDER",
       "score": 6.9,
       "tp_taken": true
@@ -26,7 +26,7 @@
       "peak_usd": 300.57501220703125,
       "stop_usd": 264.506,
       "target_usd": 343.98,
-      "days_held": 40.0,
+      "days_held": 41.0,
       "kind": "CORE",
       "score": 8.0
     },
@@ -39,7 +39,7 @@
       "peak_usd": 179.4600067138672,
       "stop_usd": 157.9248,
       "target_usd": 210.691,
-      "days_held": 12.0,
+      "days_held": 13.0,
       "kind": "CORE",
       "score": 7.4
     },
@@ -52,30 +52,56 @@
       "peak_usd": 1338.6199951171875,
       "stop_usd": 1202.97,
       "target_usd": 1690.52,
-      "days_held": 11.0,
+      "days_held": 12.0,
       "kind": "CORE",
       "score": 8.0
     },
     {
-      "ticker": "MRNA",
+      "ticker": "A",
       "tag": "core",
-      "shares": 4.005855,
-      "entry_usd": 254.31,
-      "entry_date": "2026-12-07",
-      "peak_usd": 254.31,
-      "stop_usd": 236.99,
-      "target_usd": 330.707,
-      "days_held": 3.0,
+      "shares": 21.116857,
+      "entry_usd": 176.13,
+      "entry_date": "2026-12-12",
+      "peak_usd": 176.13,
+      "stop_usd": 170.3,
+      "target_usd": 228.969,
+      "days_held": 0,
       "kind": "CORE",
-      "score": 8.0
+      "score": 7.7
+    },
+    {
+      "ticker": "ALGN",
+      "tag": "core",
+      "shares": 25.19347,
+      "entry_usd": 147.63,
+      "entry_date": "2026-12-12",
+      "peak_usd": 147.63,
+      "stop_usd": 142.33,
+      "target_usd": 191.919,
+      "days_held": 0,
+      "kind": "CORE",
+      "score": 7.4
+    },
+    {
+      "ticker": "ABT",
+      "tag": "core",
+      "shares": 28.877552,
+      "entry_usd": 104.1,
+      "entry_date": "2026-12-12",
+      "peak_usd": 104.1,
+      "stop_usd": 100.61,
+      "target_usd": 135.33,
+      "days_held": 0,
+      "kind": "CORE",
+      "score": 7.1
     },
     {
       "ticker": "DOMH",
       "tag": "sleeve",
-      "shares": 1324.902177,
-      "entry_usd": 0.8181,
-      "entry_date": "2026-12-11",
-      "peak_usd": 0.8181,
+      "shares": 1379.524481,
+      "entry_usd": 0.78,
+      "entry_date": "2026-12-12",
+      "peak_usd": 0.78,
       "stop_usd": 3.53,
       "target_usd": 6.03,
       "days_held": 0,
@@ -85,10 +111,10 @@
     {
       "ticker": "RKLB",
       "tag": "sleeve",
-      "shares": 14.820271,
-      "entry_usd": 55.955,
-      "entry_date": "2026-12-11",
-      "peak_usd": 55.955,
+      "shares": 14.742918,
+      "entry_usd": 55.84,
+      "entry_date": "2026-12-12",
+      "peak_usd": 55.84,
       "stop_usd": 57.58,
       "target_usd": 100.77,
       "days_held": 0,
@@ -96,5 +122,5 @@
       "score": 6.0
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
