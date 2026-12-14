@@ -1,37 +1,37 @@
 [
   {
-    "ticker": "ABBV",
-    "entry_usd": 290.78,
-    "stop_usd": 284.84,
-    "target_usd": 378.014,
+    "ticker": "APA",
+    "entry_usd": 39.78,
+    "stop_usd": 37.84,
+    "target_usd": 51.714,
     "score": 8.0
   },
   {
-    "ticker": "A",
-    "entry_usd": 176.13,
-    "stop_usd": 170.3,
-    "target_usd": 228.969,
+    "ticker": "COP",
+    "entry_usd": 126.08,
+    "stop_usd": 122.58,
+    "target_usd": 163.904,
     "score": 7.7
   },
   {
-    "ticker": "ALGN",
-    "entry_usd": 147.63,
-    "stop_usd": 142.33,
-    "target_usd": 191.919,
+    "ticker": "CVX",
+    "entry_usd": 197.05,
+    "stop_usd": 192.78,
+    "target_usd": 256.165,
     "score": 7.4
   },
   {
-    "ticker": "ABT",
-    "entry_usd": 104.1,
-    "stop_usd": 100.61,
-    "target_usd": 135.33,
+    "ticker": "DVN",
+    "entry_usd": 40.74,
+    "stop_usd": 39.54,
+    "target_usd": 52.962,
     "score": 7.1
   },
   {
-    "ticker": "NVO",
-    "entry_usd": 40.67,
-    "stop_usd": 39.65,
-    "target_usd": 52.871,
+    "ticker": "BKR",
+    "entry_usd": 45.21,
+    "stop_usd": 43.7,
+    "target_usd": 58.773,
     "score": 6.8
   }
 ]

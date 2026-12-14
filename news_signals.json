@@ -1,21 +1,18 @@
 {
-  "generated": "2026-12-13",
-  "freshness_days": 7,
-  "window": "2026-12-06..2026-12-13",
+  "generated": "2026-12-14T19:12",
   "signals": [
     {
       "ticker": "MRNA",
       "has_catalyst": true,
       "catalyst_type": "regulatory",
       "direction": "bullish",
-      "headline": "Swiezy katalizator regulacyjny w oknie: komitet CHMP przy EMA przyjal POZYTYWNA OPINIE rekomendujaca autoryzacje mFLUSIVA (mRNA-1010), pierwszej sezonowej szczepionki mRNA na grype, dla doroslych 50+ (opinia CHMP 10.12, komunikat Moderny 11.12). Produkt o potencjale ~1 mld USD; opinia oparta na badaniu fazy 3 na 40 805 osobach (>26% wyzsza skutecznosc wzgledna vs standardowa szczepionka). To REKOMENDACJA, nie finalna decyzja KE (KE decyduje zwykle do 67 dni), wiec sygnal realny ale umiarkowany. W tle utrzymuje sie overhang regulacyjny mRNA w USA.",
+      "headline": "EMA CHMP positive opinion recommending EU marketing authorization for mFLUSIVA flu vaccine",
       "as_of": "2026-12-11",
-      "confidence": 0.55,
-      "source_count": 3,
+      "confidence": 0.6,
+      "source_count": 2,
       "sources": [
-        {"label": "EMA — CHMP summary of positive opinion mFLUSIVA (10.12.2026)", "url": "https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-mflusiva_en.pdf"},
-        {"label": "Moderna PR via Finviz — CHMP positive opinion mFLUSIVA (11.12.2026)", "url": "https://finviz.com/news/432787/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"},
-        {"label": "Yahoo Finance — Moderna flu vaccine poised for EMA approval on positive CHMP take", "url": "https://finance.yahoo.com/news/moderna-dual-covid-flu-vaccine-181618752.html"}
+        {"label": "Stocktwits", "url": "https://stocktwits.com/news-articles/markets/equity/moderna-s-potential-1-b-flu-vaccine-gets-regulatory-recommendation-for-eu-approval/cN580ezR9ys"},
+        {"label": "Finviz/EMA", "url": "https://finviz.com/news/432787/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"}
       ]
     },
     {
@@ -23,13 +20,12 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora OPERACYJNEGO (kontrakt/przejecie/guidance/regulator) w oknie 7 dni. Zdarzenia w oknie maja charakter finansowy, nie operacyjny: wycena/zamkniecie emisji obligacji zamiennych 1,0 mld USD (0,50%, zapadalnosc 2032, zamkniecie ~10.12) oraz zmiana umowy kredytowej 04.12 (wydluzenie rewolwera do 2031). To struktura kapitalowa, nie katalizator kierunkowy. Poza oknem: przejecia (K.F. Cambodia, PathoQuest) i dywestycje CDMO/Cell Solutions ze stycznia/lutego 2026, plan sukcesji CEO. Nic operacyjnego nowego 06-13.12.",
-      "as_of": "2026-12-13",
-      "confidence": 0.3,
-      "source_count": 2,
+      "headline": "Reaffirmed 2026 guidance at upper end plus $1B convertible notes (mildly dilutive) - no fresh strong catalyst",
+      "as_of": "2026-12-07",
+      "confidence": 0.4,
+      "source_count": 1,
       "sources": [
-        {"label": "BioPharmaWatch — CRL prices $1.0B convertible senior notes", "url": "https://www.biopharmawatch.com/news/CRL/charles-river-laboratories-prices-offering-1-0-billion-convertible-senior"},
-        {"label": "Charles River — business updates / IR (BusinessWire)", "url": "https://www.businesswire.com/news/home/20260112549794/en/Charles-River-Laboratories-Provides-Business-Updates"}
+        {"label": "StockStory/Macroaxis", "url": "https://www.macroaxis.com/in-the-news/CRL"}
       ]
     },
     {
@@ -37,27 +33,12 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak swiezego katalizatora w oknie 7 dni. Istotne zdarzenia poza oknem: dywestycja rafinerii St. Paul Park i Mandan + aktywa midstream MPLX za ~4,2 mld USD (MPC 3,45 mld + MPLX 0,75 mld, zamkniecie planowane na koniec 2026); wyniki Q3 (03.11, zysk netto 7,4 mld USD / 26,59 USD na akcje), +10% dywidendy i nowa autoryzacja skupu. Nic nowego operacyjnego 06-13.12.",
-      "as_of": "2026-12-13",
+      "headline": "No fresh (<=7d) catalyst; refinery/midstream deal news predates window",
+      "as_of": "2026-11-04",
       "confidence": 0.3,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        {"label": "MPC/MPLX divest Minnesota & North Dakota refineries (Finviz)", "url": "https://finviz.com/news/413992/marathon-petroleum-corp-to-divest-minnesota-and-north-dakota-refineries-mplx-lp-to-divest-related-midstream-assets"},
-        {"label": "MPC Q3 2026 results (Webull)", "url": "https://www.webull.com/news/15859670194297856"}
-      ]
-    },
-    {
-      "ticker": "VTRS",
-      "has_catalyst": false,
-      "catalyst_type": "none",
-      "direction": "neutral",
-      "headline": "Brak swiezego katalizatora operacyjnego w oknie 7 dni. Element przyszly: potencjalna aprobata/launch szybko dzialajacego meloksykamu wciaz PENDING (nie fakt). Dywidenda 0,12 USD platna 16.12 (record 23.11) - rutyna, nie katalizator. Poza oknem: wyniki Q3 (05.11, podniesiono srodki widelek prognoz), planowane przejecie Pacira BioSciences (zamkniecie zapowiadane do konca listopada, brak potwierdzenia). Nic nowego 06-13.12.",
-      "as_of": "2026-12-13",
-      "confidence": 0.3,
-      "source_count": 2,
-      "sources": [
-        {"label": "Viatris Q3 2026 results (Morningstar/PR Newswire)", "url": "https://www.morningstar.com/news/pr-newswire/20261105ne89310/viatris-reports-third-quarter-2026-financial-results"},
-        {"label": "Viatris announces quarterly dividend (StockAnalysis/PR Newswire)", "url": "https://stockanalysis.com/news/pr/268928-viatris-announces-quarterly-dividend/"}
+        {"label": "Finviz", "url": "https://finviz.com/news/413992/marathon-petroleum-corp-to-divest-minnesota-and-north-dakota-refineries-mplx-lp-to-divest-related-midstream-assets"}
       ]
     },
     {
@@ -65,13 +46,25 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Brak katalizatora w scislym oknie 7 dni (06-13.12). Najswiezsze zdarzenie - zamkniecie zakupu terenu bylej rafinerii Houston od LyondellBasell za 320,5 mln USD - mialo miejsce 04.12, czyli ~9 dni temu, POZA 7-dniowym oknem swiezosci; to w dodatku realizacja znanej od pazdziernika transakcji, nie nowy zaskakujacy katalizator. Dywidenda 1,20 USD platna 21.12 - rutyna. Wyniki Q4/FY2026 dopiero 28.01.2027. Nic nowego 06-13.12.",
-      "as_of": "2026-12-13",
+      "headline": "No fresh catalyst; latest material item is Q3 2026 results (Oct 22)",
+      "as_of": "2026-10-22",
       "confidence": 0.3,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        {"label": "Valero completes Houston refinery purchase (PlasticsToday, 04.12)", "url": "https://plasticstoday.com/resin-pricing/valero-completes-purchase-of-lyb-s-houston-refinery"},
-        {"label": "Valero Houston refinery deal (Zacks)", "url": "https://zacks.com/stock/news/3022990/valero-s-320-5m-houston-refinery-deal-a-growth-catalyst-for-vlo"}
+        {"label": "FinancialContent", "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"}
+      ]
+    },
+    {
+      "ticker": "PSX",
+      "has_catalyst": false,
+      "catalyst_type": "none",
+      "direction": "neutral",
+      "headline": "No fresh catalyst; latest material news is March 2026 Elliott board settlement",
+      "as_of": "2026-03-01",
+      "confidence": 0.2,
+      "source_count": 1,
+      "sources": [
+        {"label": "SeekingAlpha", "url": "https://seekingalpha.com/news/4562305-phillips-66-adds-two-directors-to-avoid-proxy-battle-with-elliott"}
       ]
     }
   ]

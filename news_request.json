@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T19:15",
+  "generated": "2026-12-14T19:15",
   "freshness_days": 7,
   "instruction": "Dla każdego tickera sprawdź przez web_search świeże (<=7 dni) newsy. Oceń czy jest ISTOTNY katalizator (kontrakt, przejęcie/fuzja, zmiana prognoz, premiera produktu, decyzja regulatora, ważna rekomendacja). Szum PR/marketing = has_catalyst:false. Wymagaj >=2 niezależnych źródeł dla has_catalyst:true. Świeżość ponad pamięć: TYLKO to, co znajdziesz teraz.",
   "schema_example": {
@@ -35,13 +35,13 @@
       "sector": ""
     },
     {
-      "ticker": "VTRS",
-      "name": "VTRS",
+      "ticker": "VLO",
+      "name": "VLO",
       "sector": ""
     },
     {
-      "ticker": "VLO",
-      "name": "VLO",
+      "ticker": "PSX",
+      "name": "PSX",
       "sector": ""
     }
   ]

@@ -1,8 +1,13 @@
 {
-  "generated": "2026-12-13",
-  "window": "2026-12-06..2026-12-13",
-  "note": "Brak swiezych klastrow smart-money (zakupow z konwikcja) w oknie 7 dni dla MRNA/CRL/MPC/VTRS/VLO. INSIDERZY (OpenInsider/Form 4): przewaga SPRZEDAZY lub transakcje planowe (10b5-1)/grantowe, zero open-market buy klastrow. MRNA - prezes Stephen Hoge wykonal opcje i sprzedal ~220 mln USD 03-04.12 w ramach planu 10b5-1 (sprzedaz zaplanowana, nie sygnal; brak open-market kupna przez 12 mies., ~290 mln USD sprzedazy insiderow lacznie); dyrektor Afeyan przekazal 59 765 akcji do funduszu charytatywnego 04.12 (dar, nie rynek). MPC - 0 kupujacych w 30/90 dni, 2 sprzedajacych w 90 dni, sprzedaze czesciowo 10b5-1; nic w oknie. VLO/CRL/VTRS - brak dowodow na jakiekolwiek open-market buy klastry w oknie. KONGRES: zadna transakcja w oknie 7 dni (historyczne wpisy MPC/VLO poza oknem). 13F/Dataroma: tylko dane kwartalne (Q1-Q3 2026), brak swiezej konwergencji w oknie. Wszystkie tickery NEUTRAL - brak sygnalu konwikcji ani klastra wyjsc do zablokowania.",
-  "insiders": {},
+  "generated": "2026-12-14T19:12",
+  "note": "Agent research KROK D2b. All candidates show net insider SELLING (mostly 10b5-1 planned), no open-market C-suite buy cluster, no fresh 13F accumulation (latest 13F Q4 2025), no congress buys. No discretionary cluster-sell -> no exit-shield block. Net: NEUTRAL for all.",
+  "insiders": {
+    "MRNA": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -35, "cluster_sell": false},
+    "CRL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -60, "cluster_sell": false},
+    "MPC": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -10, "cluster_sell": false},
+    "VLO": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -5, "cluster_sell": false},
+    "PSX": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -8, "cluster_sell": false}
+  },
   "funds": {},
   "politicians": {},
   "sector_exits": []
