@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-14T19:12",
+  "generated": "2026-12-15T19:12",
   "signals": [
     {
       "ticker": "MRNA",
       "has_catalyst": true,
       "catalyst_type": "regulatory",
       "direction": "bullish",
-      "headline": "EMA CHMP positive opinion recommending EU marketing authorization for mFLUSIVA flu vaccine",
+      "headline": "EMA CHMP positive opinion recommending EU marketing authorization for mFLUSIVA mRNA flu vaccine (Dec 11); EC final decision pending",
       "as_of": "2026-12-11",
       "confidence": 0.6,
       "source_count": 2,
@@ -20,12 +20,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Reaffirmed 2026 guidance at upper end plus $1B convertible notes (mildly dilutive) - no fresh strong catalyst",
-      "as_of": "2026-12-07",
+      "headline": "Dec financing/housekeeping only: $1B 0.50% convertible notes priced (Dec 10, mildly dilutive) + revolver extended to 2031 (Dec 4). No fresh contract/acquisition/guidance-raise catalyst",
+      "as_of": "2026-12-10",
       "confidence": 0.4,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        {"label": "StockStory/Macroaxis", "url": "https://www.macroaxis.com/in-the-news/CRL"}
+        {"label": "BiopharmaWatch", "url": "https://www.biopharmawatch.com/news/CRL/charles-river-laboratories-prices-offering-1-0-billion-convertible-senior"},
+        {"label": "BusinessWire", "url": "https://www.businesswire.com/news/home/20260112549794/en/Charles-River-Laboratories-Provides-Business-Updates"}
       ]
     },
     {
@@ -33,12 +34,12 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh (<=7d) catalyst; refinery/midstream deal news predates window",
-      "as_of": "2026-11-04",
+      "headline": "No fresh (<=7d) catalyst; latest material item is MN/ND refinery + midstream divestiture to CVR Energy ($4.2B) announced Nov 3, outside window",
+      "as_of": "2026-11-03",
       "confidence": 0.3,
       "source_count": 1,
       "sources": [
-        {"label": "Finviz", "url": "https://finviz.com/news/413992/marathon-petroleum-corp-to-divest-minnesota-and-north-dakota-refineries-mplx-lp-to-divest-related-midstream-assets"}
+        {"label": "SeekingAlpha", "url": "https://seekingalpha.com/pr/20291426"}
       ]
     },
     {
@@ -46,7 +47,7 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh catalyst; latest material item is Q3 2026 results (Oct 22)",
+      "headline": "No confirmed fresh (<=7d) catalyst; Q3 2026 results (Oct 22) and $1.20 dividend (payable Dec 21) are routine; LyondellBasell Houston refinery acquisition undated/unconfirmed in window",
       "as_of": "2026-10-22",
       "confidence": 0.3,
       "source_count": 1,
@@ -59,12 +60,12 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh catalyst; latest material news is March 2026 Elliott board settlement",
-      "as_of": "2026-03-01",
+      "headline": "No fresh (<=7d) catalyst; latest material items (WRB Refining buyout Sep 2025, EPIC NGL close Apr 2025) far outside window",
+      "as_of": "2025-09-09",
       "confidence": 0.2,
       "source_count": 1,
       "sources": [
-        {"label": "SeekingAlpha", "url": "https://seekingalpha.com/news/4562305-phillips-66-adds-two-directors-to-avoid-proxy-battle-with-elliott"}
+        {"label": "BusinessWire", "url": "https://www.businesswire.com/news/home/20250909376541/en/Phillips-66-announces-agreement-to-purchase-remaining-interest-in-WRB-Refining-LP"}
       ]
     }
   ]

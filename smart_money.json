@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-14T19:12",
-  "note": "Agent research KROK D2b. All candidates show net insider SELLING (mostly 10b5-1 planned), no open-market C-suite buy cluster, no fresh 13F accumulation (latest 13F Q4 2025), no congress buys. No discretionary cluster-sell -> no exit-shield block. Net: NEUTRAL for all.",
+  "generated": "2026-12-15T19:12",
+  "note": "Agent research KROK D2b (2026-12-15). No open-market insider cluster BUYS on any candidate. Net insider SELLING: VLO (SVP Fisher ~$7.7M sales, latest 2026-11-03, no buys); PSX (7 insiders ~$52.1M sales vs. one small director buy $60.6K by Kevin Meyers - not a cluster); MPC (MPLX insiders selling). No fresh 13F accumulation (latest 13F Q4 2025). No December congress buys in window; MPC had congress SELLS (Dave Taylor, latest 2026-10-29); nothing on MRNA/CRL. No discretionary cluster-sell -> no exit-shield block (account flat anyway). Net: NEUTRAL for all.",
   "insiders": {
     "MRNA": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -35, "cluster_sell": false},
     "CRL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -60, "cluster_sell": false},
     "MPC": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -10, "cluster_sell": false},
     "VLO": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -5, "cluster_sell": false},
-    "PSX": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -8, "cluster_sell": false}
+    "PSX": {"n_insiders": 1, "n_directors": 1, "total_usd": 60600, "price_vs_52wh_pct": -8, "cluster_sell": false}
   },
   "funds": {},
   "politicians": {},

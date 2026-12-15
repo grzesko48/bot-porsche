@@ -2583,5 +2583,71 @@
     "value_pln": 3400.0,
     "pnl_pln": 0.0,
     "reason": "wejście (sleeve, score 6.0)"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "ASML",
+    "tag": "core",
+    "side": "SELL",
+    "shares": 2.8267,
+    "price_usd": 1289.47,
+    "value_pln": 15126.74,
+    "pnl_pln": -150.91,
+    "reason": "time-stop 15d, zysk <3% (-1.0%)"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "SELL",
+    "shares": 1301.1462,
+    "price_usd": 0.82,
+    "value_pln": 4420.78,
+    "pnl_pln": -23.22,
+    "reason": "stop trafiony (zwrot -0.5%)"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "RKLB",
+    "tag": "sleeve",
+    "side": "SELL",
+    "shares": 14.3318,
+    "price_usd": 57.53,
+    "value_pln": 3421.71,
+    "pnl_pln": 21.71,
+    "reason": "stop trafiony (zwrot +0.6%)"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "EOG",
+    "tag": "core",
+    "side": "BUY",
+    "shares": 26.7911,
+    "price_usd": 136.6,
+    "value_pln": 15187.62,
+    "pnl_pln": 0.0,
+    "reason": "wejście (core, score 7.7)"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "BUY",
+    "shares": 1307.9802,
+    "price_usd": 0.82,
+    "value_pln": 4444.0,
+    "pnl_pln": 0.0,
+    "reason": "wejście (sleeve, score 6.6)"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "RKLB",
+    "tag": "sleeve",
+    "side": "BUY",
+    "shares": 14.2409,
+    "price_usd": 57.53,
+    "value_pln": 3400.0,
+    "pnl_pln": 0.0,
+    "reason": "wejście (sleeve, score 6.0)"
   }
 ]

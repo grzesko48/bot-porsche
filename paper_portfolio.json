@@ -1,5 +1,5 @@
 {
-  "cash_pln": 2784.1879104192885,
+  "cash_pln": 2721.8036113787057,
   "start_capital_pln": 100000.0,
   "start_date": "2026-06-16",
   "positions": [
@@ -12,7 +12,7 @@
       "peak_usd": 98.75,
       "stop_usd": 86.9,
       "target_usd": 100.81,
-      "days_held": 45.0,
+      "days_held": 46.0,
       "kind": "INSIDER",
       "score": 6.9,
       "tp_taken": true
@@ -26,20 +26,7 @@
       "peak_usd": 300.57501220703125,
       "stop_usd": 264.506,
       "target_usd": 343.98,
-      "days_held": 43.0,
-      "kind": "CORE",
-      "score": 8.0
-    },
-    {
-      "ticker": "ASML",
-      "tag": "core",
-      "shares": 2.82674,
-      "entry_usd": 1302.335,
-      "entry_date": "2026-11-25",
-      "peak_usd": 1338.6199951171875,
-      "stop_usd": 1202.97,
-      "target_usd": 1690.52,
-      "days_held": 14.0,
+      "days_held": 44.0,
       "kind": "CORE",
       "score": 8.0
     },
@@ -49,10 +36,10 @@
       "shares": 21.116857,
       "entry_usd": 176.13,
       "entry_date": "2026-12-12",
-      "peak_usd": 176.1300048828125,
+      "peak_usd": 176.33999633789062,
       "stop_usd": 170.3,
       "target_usd": 228.969,
-      "days_held": 2.0,
+      "days_held": 3.0,
       "kind": "CORE",
       "score": 7.7
     },
@@ -65,7 +52,7 @@
       "peak_usd": 147.6300048828125,
       "stop_usd": 142.33,
       "target_usd": 191.919,
-      "days_held": 2.0,
+      "days_held": 3.0,
       "kind": "CORE",
       "score": 7.4
     },
@@ -78,7 +65,7 @@
       "peak_usd": 104.1,
       "stop_usd": 100.61,
       "target_usd": 135.33,
-      "days_held": 2.0,
+      "days_held": 3.0,
       "kind": "CORE",
       "score": 7.1
     },
@@ -91,7 +78,7 @@
       "peak_usd": 40.67,
       "stop_usd": 39.65,
       "target_usd": 52.871,
-      "days_held": 1.0,
+      "days_held": 2.0,
       "kind": "CORE",
       "score": 6.8
     },
@@ -104,7 +91,7 @@
       "peak_usd": 39.77,
       "stop_usd": 37.84,
       "target_usd": 51.714,
-      "days_held": 0,
+      "days_held": 1.0,
       "kind": "CORE",
       "score": 8.0
     },
@@ -117,6 +104,19 @@
       "peak_usd": 126.055,
       "stop_usd": 122.58,
       "target_usd": 163.904,
+      "days_held": 1.0,
+      "kind": "CORE",
+      "score": 7.7
+    },
+    {
+      "ticker": "EOG",
+      "tag": "core",
+      "shares": 26.791116,
+      "entry_usd": 136.6,
+      "entry_date": "2026-12-15",
+      "peak_usd": 136.6,
+      "stop_usd": 132.94,
+      "target_usd": 177.463,
       "days_held": 0,
       "kind": "CORE",
       "score": 7.7
@@ -124,10 +124,10 @@
     {
       "ticker": "DOMH",
       "tag": "sleeve",
-      "shares": 1301.14624,
-      "entry_usd": 0.823,
-      "entry_date": "2026-12-14",
-      "peak_usd": 0.823,
+      "shares": 1307.980155,
+      "entry_usd": 0.8187,
+      "entry_date": "2026-12-15",
+      "peak_usd": 0.8187,
       "stop_usd": 3.53,
       "target_usd": 6.03,
       "days_held": 0,
@@ -137,10 +137,10 @@
     {
       "ticker": "RKLB",
       "tag": "sleeve",
-      "shares": 14.331796,
-      "entry_usd": 57.165,
-      "entry_date": "2026-12-14",
-      "peak_usd": 57.165,
+      "shares": 14.240868,
+      "entry_usd": 57.53,
+      "entry_date": "2026-12-15",
+      "peak_usd": 57.53,
       "stop_usd": 57.58,
       "target_usd": 100.77,
       "days_held": 0,
@@ -148,5 +148,5 @@
       "score": 6.0
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }
