@@ -1,37 +1,37 @@
 [
   {
     "ticker": "COP",
-    "entry_usd": 123.6,
-    "stop_usd": 120.09,
-    "target_usd": 160.68,
+    "entry_usd": 123.53,
+    "stop_usd": 119.92,
+    "target_usd": 160.589,
     "score": 8.0
   },
   {
-    "ticker": "EOG",
-    "entry_usd": 136.51,
-    "stop_usd": 132.94,
-    "target_usd": 177.463,
+    "ticker": "CVX",
+    "entry_usd": 192.65,
+    "stop_usd": 188.08,
+    "target_usd": 250.445,
     "score": 7.7
   },
   {
     "ticker": "DVN",
-    "entry_usd": 39.93,
-    "stop_usd": 38.66,
-    "target_usd": 51.909,
+    "entry_usd": 39.47,
+    "stop_usd": 38.36,
+    "target_usd": 51.311,
     "score": 7.4
   },
   {
     "ticker": "FANG",
-    "entry_usd": 163.92,
-    "stop_usd": 158.0,
-    "target_usd": 213.096,
+    "entry_usd": 163.01,
+    "stop_usd": 157.49,
+    "target_usd": 211.913,
     "score": 7.1
   },
   {
-    "ticker": "EQT",
-    "entry_usd": 46.78,
-    "stop_usd": 45.17,
-    "target_usd": 60.814,
+    "ticker": "BKR",
+    "entry_usd": 44.51,
+    "stop_usd": 42.74,
+    "target_usd": 57.863,
     "score": 6.8
   }
 ]
