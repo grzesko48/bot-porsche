@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-15T19:12",
+  "generated": "2026-12-16T19:13",
   "signals": [
     {
       "ticker": "MRNA",
       "has_catalyst": true,
       "catalyst_type": "regulatory",
       "direction": "bullish",
-      "headline": "EMA CHMP positive opinion recommending EU marketing authorization for mFLUSIVA mRNA flu vaccine (Dec 11); EC final decision pending",
+      "headline": "EMA CHMP positive opinion recommending EU marketing authorization for mFLUSIVA mRNA seasonal flu vaccine (Dec 11); EC final decision pending. Fresh regulatory tailwind within 7d.",
       "as_of": "2026-12-11",
       "confidence": 0.6,
       "source_count": 2,
       "sources": [
-        {"label": "Stocktwits", "url": "https://stocktwits.com/news-articles/markets/equity/moderna-s-potential-1-b-flu-vaccine-gets-regulatory-recommendation-for-eu-approval/cN580ezR9ys"},
-        {"label": "Finviz/EMA", "url": "https://finviz.com/news/432787/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"}
+        {"label": "Finviz/EMA release", "url": "https://finviz.com/news/432787/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"},
+        {"label": "Zacks", "url": "https://www.zacks.com/stock/news/2877232/mrna-stock-gains-after-chmp-endorses-covid-19-influenza-combo-shot"}
       ]
     },
     {
@@ -20,13 +20,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "Dec financing/housekeeping only: $1B 0.50% convertible notes priced (Dec 10, mildly dilutive) + revolver extended to 2031 (Dec 4). No fresh contract/acquisition/guidance-raise catalyst",
-      "as_of": "2026-12-10",
+      "headline": "December items are financing/housekeeping only: credit agreement amended + revolver extended to 2031 (Dec 4), $1B convertible notes, Evercore conference presentation (Dec 2). No fresh contract/acquisition/guidance-raise catalyst.",
+      "as_of": "2026-12-04",
       "confidence": 0.4,
       "source_count": 2,
       "sources": [
-        {"label": "BiopharmaWatch", "url": "https://www.biopharmawatch.com/news/CRL/charles-river-laboratories-prices-offering-1-0-billion-convertible-senior"},
-        {"label": "BusinessWire", "url": "https://www.businesswire.com/news/home/20260112549794/en/Charles-River-Laboratories-Provides-Business-Updates"}
+        {"label": "Business Wire (Evercore)", "url": "https://www.businesswire.com/news/home/20260112549794/en/"},
+        {"label": "8-K credit amendment", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-business-updates"}
       ]
     },
     {
@@ -34,12 +34,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh (<=7d) catalyst; latest material item is MN/ND refinery + midstream divestiture to CVR Energy ($4.2B) announced Nov 3, outside window",
-      "as_of": "2026-11-03",
-      "confidence": 0.3,
-      "source_count": 1,
+      "headline": "No catalyst within 7d. Recent context: refinery divestiture announced Nov 3 (stock -28% from Oct high), dividend +10% Oct 28, Zacks Rank #3 Hold (Dec 3 estimates drifting up). Nothing fresh.",
+      "as_of": "2026-12-03",
+      "confidence": 0.4,
+      "source_count": 2,
       "sources": [
-        {"label": "SeekingAlpha", "url": "https://seekingalpha.com/pr/20291426"}
+        {"label": "Zacks/Trefis context", "url": "https://www.trefis.com/data/companies/MPC?from=home_trending"},
+        {"label": "Seeking Alpha Q3", "url": "https://seekingalpha.com/pr/20385173"}
       ]
     },
     {
@@ -47,25 +48,26 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No confirmed fresh (<=7d) catalyst; Q3 2026 results (Oct 22) and $1.20 dividend (payable Dec 21) are routine; LyondellBasell Houston refinery acquisition undated/unconfirmed in window",
-      "as_of": "2026-10-22",
-      "confidence": 0.3,
-      "source_count": 1,
+      "headline": "No December catalyst. Last material news Q3 results Oct 22 (St. Charles FCC optimization done). Next catalyst is Q4/FY2026 earnings Jan 28, 2027. BofA downgrade on valuation (Dec 2025).",
+      "as_of": "2026-12-16",
+      "confidence": 0.4,
+      "source_count": 2,
       "sources": [
-        {"label": "FinancialContent", "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"}
+        {"label": "Finviz earnings date", "url": "https://finviz.com/news/428684/valero-energy-corporation-to-announce-fourth-quarter-and-full-year-2026-earnings-results-on-january-28-2027"},
+        {"label": "FinancialContent Q3", "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"}
       ]
     },
     {
-      "ticker": "PSX",
+      "ticker": "HUM",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh (<=7d) catalyst; latest material items (WRB Refining buyout Sep 2025, EPIC NGL close Apr 2025) far outside window",
-      "as_of": "2025-09-09",
-      "confidence": 0.2,
+      "headline": "No reliable fresh catalyst. Only a Dec 7 promotional aggregator piece with conflicting EPS figures (>=$9.50 vs transcript $15.09 vs Feb guidance $9.00). Q3 reported Nov 6; MA margin-restoration target 2028. Insufficient confirmation.",
+      "as_of": "2026-12-07",
+      "confidence": 0.3,
       "source_count": 1,
       "sources": [
-        {"label": "BusinessWire", "url": "https://www.businesswire.com/news/home/20250909376541/en/Phillips-66-announces-agreement-to-purchase-remaining-interest-in-WRB-Refining-LP"}
+        {"label": "Humana IR FY2026 guidance", "url": "https://news.humana.com/press-room/press-releases/2026/humana-reports-fourth-quarter-2025-financial-results--provides"}
       ]
     }
   ]

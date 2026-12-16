@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-15T19:12",
-  "note": "Agent research KROK D2b (2026-12-15). No open-market insider cluster BUYS on any candidate. Net insider SELLING: VLO (SVP Fisher ~$7.7M sales, latest 2026-11-03, no buys); PSX (7 insiders ~$52.1M sales vs. one small director buy $60.6K by Kevin Meyers - not a cluster); MPC (MPLX insiders selling). No fresh 13F accumulation (latest 13F Q4 2025). No December congress buys in window; MPC had congress SELLS (Dave Taylor, latest 2026-10-29); nothing on MRNA/CRL. No discretionary cluster-sell -> no exit-shield block (account flat anyway). Net: NEUTRAL for all.",
+  "generated": "2026-12-16T19:13",
+  "note": "Agent research KROK D2b (2026-12-16). No open-market insider cluster BUYS on any candidate. Net insider SELLING: MRNA (~$290M sales 12mo to Dec 8, mostly pre-arranged plans, 0 buyers 30/90d); VLO (SVP Eric Fisher ~$7.7M sales, 4 filings Mar-Jun, no buys); MPC (5 insiders ~$13M sales, latest Henschen 2026-11-17, no buys). CRL: no fresh insider activity found. HUM: congress mixed (148 trades ~73 buy/72 sell, Khanna heaviest) but no open-market insider cluster buy. No fresh 13F accumulation (latest 13F Q3 2026). Congress: tiny MRNA buy (Cisneros $1-15k Oct 20), MPC/VLO congress SELLS (Taylor Aug 06; Cisneros VLO Feb). STOCK Act 45d window -> Dec trades may not show yet. No discretionary cluster-sell on a HELD name (account flat) -> no exit-shield block. Net: NEUTRAL for all.",
   "insiders": {
     "MRNA": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -35, "cluster_sell": false},
     "CRL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -60, "cluster_sell": false},
-    "MPC": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -10, "cluster_sell": false},
-    "VLO": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -5, "cluster_sell": false},
-    "PSX": {"n_insiders": 1, "n_directors": 1, "total_usd": 60600, "price_vs_52wh_pct": -8, "cluster_sell": false}
+    "MPC": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -28, "cluster_sell": false},
+    "VLO": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -10, "cluster_sell": false},
+    "HUM": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -15, "cluster_sell": false}
   },
   "funds": {},
   "politicians": {},
