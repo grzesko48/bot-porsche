@@ -142095,5 +142095,1669 @@
       "HUM"
     ],
     "divergence": []
+  },
+  {
+    "date": "2026-12-17",
+    "timestamp_utc": "2026-12-17T19:12:49+00:00",
+    "mode": "shadow",
+    "candidates": [
+      {
+        "ticker": "APA",
+        "mom_score": 53.7418,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 53.7418,
+        "score_lens": 53.7418
+      },
+      {
+        "ticker": "BKR",
+        "mom_score": -13.8182,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -13.8182,
+        "score_lens": -13.8182
+      },
+      {
+        "ticker": "CVX",
+        "mom_score": 25.4284,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 25.4284,
+        "score_lens": 25.4284
+      },
+      {
+        "ticker": "COP",
+        "mom_score": 34.6454,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 34.6454,
+        "score_lens": 34.6454
+      },
+      {
+        "ticker": "DVN",
+        "mom_score": 6.9262,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 6.9262,
+        "score_lens": 6.9262
+      },
+      {
+        "ticker": "FANG",
+        "mom_score": 3.7187,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 3.7187,
+        "score_lens": 3.7187
+      },
+      {
+        "ticker": "EOG",
+        "mom_score": 25.9199,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 25.9199,
+        "score_lens": 25.9199
+      },
+      {
+        "ticker": "EQT",
+        "mom_score": -13.1881,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -13.1881,
+        "score_lens": -13.1881
+      },
+      {
+        "ticker": "EXE",
+        "mom_score": -19.7461,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -19.7461,
+        "score_lens": -19.7461
+      },
+      {
+        "ticker": "XOM",
+        "mom_score": 23.6229,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 23.6229,
+        "score_lens": 23.6229
+      },
+      {
+        "ticker": "HAL",
+        "mom_score": 0.5955,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 0.5955,
+        "score_lens": 0.5955
+      },
+      {
+        "ticker": "KMI",
+        "mom_score": 8.1472,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 8.1472,
+        "score_lens": 8.1472
+      },
+      {
+        "ticker": "MPC",
+        "mom_score": 67.9166,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 67.9166,
+        "score_lens": 67.9166
+      },
+      {
+        "ticker": "OXY",
+        "mom_score": 14.4958,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 14.4958,
+        "score_lens": 14.4958
+      },
+      {
+        "ticker": "OKE",
+        "mom_score": 13.1201,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 13.1201,
+        "score_lens": 13.1201
+      },
+      {
+        "ticker": "PSX",
+        "mom_score": 57.4369,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 57.4369,
+        "score_lens": 57.4369
+      },
+      {
+        "ticker": "SLB",
+        "mom_score": 12.3908,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 12.3908,
+        "score_lens": 12.3908
+      },
+      {
+        "ticker": "TRGP",
+        "mom_score": 37.3557,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 37.3557,
+        "score_lens": 37.3557
+      },
+      {
+        "ticker": "TPL",
+        "mom_score": -20.1158,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -20.1158,
+        "score_lens": -20.1158
+      },
+      {
+        "ticker": "VLO",
+        "mom_score": 65.1153,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 65.1153,
+        "score_lens": 65.1153
+      },
+      {
+        "ticker": "WMB",
+        "mom_score": 1.4072,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 1.4072,
+        "score_lens": 1.4072
+      },
+      {
+        "ticker": "NVO",
+        "mom_score": -10.2877,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -10.2877,
+        "score_lens": -10.2877
+      },
+      {
+        "ticker": "ABT",
+        "mom_score": -4.6601,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -4.6601,
+        "score_lens": -4.6601
+      },
+      {
+        "ticker": "ABBV",
+        "mom_score": 28.6923,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 28.6923,
+        "score_lens": 28.6923
+      },
+      {
+        "ticker": "A",
+        "mom_score": 28.1732,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 28.1732,
+        "score_lens": 28.1732
+      },
+      {
+        "ticker": "ALGN",
+        "mom_score": 11.2567,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 11.2567,
+        "score_lens": 11.2567
+      },
+      {
+        "ticker": "AMGN",
+        "mom_score": 32.4841,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 32.4841,
+        "score_lens": 32.4841
+      },
+      {
+        "ticker": "BAX",
+        "mom_score": 31.4145,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 31.4145,
+        "score_lens": 31.4145
+      },
+      {
+        "ticker": "BDX",
+        "mom_score": 40.399,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 40.399,
+        "score_lens": 40.399
+      },
+      {
+        "ticker": "BIIB",
+        "mom_score": 36.961,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 36.961,
+        "score_lens": 36.961
+      },
+      {
+        "ticker": "BSX",
+        "mom_score": -39.7787,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -39.7787,
+        "score_lens": -39.7787
+      },
+      {
+        "ticker": "BMY",
+        "mom_score": 19.2686,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 19.2686,
+        "score_lens": 19.2686
+      },
+      {
+        "ticker": "CAH",
+        "mom_score": 34.4646,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 34.4646,
+        "score_lens": 34.4646
+      },
+      {
+        "ticker": "COR",
+        "mom_score": 10.6244,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 10.6244,
+        "score_lens": 10.6244
+      },
+      {
+        "ticker": "CNC",
+        "mom_score": 58.9342,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 58.9342,
+        "score_lens": 58.9342
+      },
+      {
+        "ticker": "CRL",
+        "mom_score": 87.2496,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 87.2496,
+        "score_lens": 87.2496
+      },
+      {
+        "ticker": "CI",
+        "mom_score": 7.706,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 7.706,
+        "score_lens": 7.706
+      },
+      {
+        "ticker": "COO",
+        "mom_score": -12.4388,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -12.4388,
+        "score_lens": -12.4388
+      },
+      {
+        "ticker": "CVS",
+        "mom_score": 2.9912,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 2.9912,
+        "score_lens": 2.9912
+      },
+      {
+        "ticker": "DHR",
+        "mom_score": 13.4986,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 13.4986,
+        "score_lens": 13.4986
+      },
+      {
+        "ticker": "DVA",
+        "mom_score": 17.3511,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 17.3511,
+        "score_lens": 17.3511
+      },
+      {
+        "ticker": "DXCM",
+        "mom_score": 25.6683,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 25.6683,
+        "score_lens": 25.6683
+      },
+      {
+        "ticker": "EW",
+        "mom_score": 22.4303,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 22.4303,
+        "score_lens": 22.4303
+      },
+      {
+        "ticker": "ELV",
+        "mom_score": 22.4224,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 22.4224,
+        "score_lens": 22.4224
+      },
+      {
+        "ticker": "GEHC",
+        "mom_score": 17.9147,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 17.9147,
+        "score_lens": 17.9147
+      },
+      {
+        "ticker": "GILD",
+        "mom_score": 32.5957,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 32.5957,
+        "score_lens": 32.5957
+      },
+      {
+        "ticker": "HCA",
+        "mom_score": 15.3494,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 15.3494,
+        "score_lens": 15.3494
+      },
+      {
+        "ticker": "HSIC",
+        "mom_score": 10.7568,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 10.7568,
+        "score_lens": 10.7568
+      },
+      {
+        "ticker": "HUM",
+        "mom_score": 61.2299,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 61.2299,
+        "score_lens": 61.2299
+      },
+      {
+        "ticker": "IDXX",
+        "mom_score": 12.4687,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 12.4687,
+        "score_lens": 12.4687
+      },
+      {
+        "ticker": "ILMN",
+        "mom_score": 46.6205,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 46.6205,
+        "score_lens": 46.6205
+      },
+      {
+        "ticker": "INCY",
+        "mom_score": 13.0834,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 13.0834,
+        "score_lens": 13.0834
+      },
+      {
+        "ticker": "PODD",
+        "mom_score": -30.7707,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -30.7707,
+        "score_lens": -30.7707
+      },
+      {
+        "ticker": "ISRG",
+        "mom_score": -9.9268,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -9.9268,
+        "score_lens": -9.9268
+      },
+      {
+        "ticker": "IQV",
+        "mom_score": 23.6752,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 23.6752,
+        "score_lens": 23.6752
+      },
+      {
+        "ticker": "JNJ",
+        "mom_score": 29.9542,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 29.9542,
+        "score_lens": 29.9542
+      },
+      {
+        "ticker": "LH",
+        "mom_score": 35.78,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 35.78,
+        "score_lens": 35.78
+      },
+      {
+        "ticker": "LLY",
+        "mom_score": 33.2754,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 33.2754,
+        "score_lens": 33.2754
+      },
+      {
+        "ticker": "MCK",
+        "mom_score": 33.7548,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 33.7548,
+        "score_lens": 33.7548
+      },
+      {
+        "ticker": "MDT",
+        "mom_score": 16.7902,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 16.7902,
+        "score_lens": 16.7902
+      },
+      {
+        "ticker": "MRK",
+        "mom_score": 36.5075,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 36.5075,
+        "score_lens": 36.5075
+      },
+      {
+        "ticker": "MTD",
+        "mom_score": 33.9879,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 33.9879,
+        "score_lens": 33.9879
+      },
+      {
+        "ticker": "MRNA",
+        "mom_score": 476.8543,
+        "news_scalar": 1.09,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.09,
+        "score_baseline": 476.8543,
+        "score_lens": 519.7712
+      },
+      {
+        "ticker": "PFE",
+        "mom_score": 15.4271,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 15.4271,
+        "score_lens": 15.4271
+      },
+      {
+        "ticker": "DGX",
+        "mom_score": 31.7083,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 31.7083,
+        "score_lens": 31.7083
+      },
+      {
+        "ticker": "REGN",
+        "mom_score": 37.8951,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 37.8951,
+        "score_lens": 37.8951
+      },
+      {
+        "ticker": "RMD",
+        "mom_score": 4.4588,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 4.4588,
+        "score_lens": 4.4588
+      },
+      {
+        "ticker": "RVTY",
+        "mom_score": 50.9374,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 50.9374,
+        "score_lens": 50.9374
+      },
+      {
+        "ticker": "SOLV",
+        "mom_score": 11.0226,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 11.0226,
+        "score_lens": 11.0226
+      },
+      {
+        "ticker": "STE",
+        "mom_score": 8.5497,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 8.5497,
+        "score_lens": 8.5497
+      },
+      {
+        "ticker": "SYK",
+        "mom_score": -6.7874,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -6.7874,
+        "score_lens": -6.7874
+      },
+      {
+        "ticker": "TMO",
+        "mom_score": 28.0428,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 28.0428,
+        "score_lens": 28.0428
+      },
+      {
+        "ticker": "UNH",
+        "mom_score": 12.7176,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 12.7176,
+        "score_lens": 12.7176
+      },
+      {
+        "ticker": "UHS",
+        "mom_score": -0.163,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -0.163,
+        "score_lens": -0.163
+      },
+      {
+        "ticker": "VEEV",
+        "mom_score": 25.118,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 25.118,
+        "score_lens": 25.118
+      },
+      {
+        "ticker": "VRTX",
+        "mom_score": 17.3532,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 17.3532,
+        "score_lens": 17.3532
+      },
+      {
+        "ticker": "VTRS",
+        "mom_score": 62.6279,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 62.6279,
+        "score_lens": 62.6279
+      },
+      {
+        "ticker": "WAT",
+        "mom_score": 21.3966,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 21.3966,
+        "score_lens": 21.3966
+      },
+      {
+        "ticker": "WST",
+        "mom_score": 43.8788,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 43.8788,
+        "score_lens": 43.8788
+      },
+      {
+        "ticker": "ZBH",
+        "mom_score": 13.471,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 13.471,
+        "score_lens": 13.471
+      },
+      {
+        "ticker": "ZTS",
+        "mom_score": -10.5818,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -10.5818,
+        "score_lens": -10.5818
+      }
+    ],
+    "baseline_top": [
+      "MRNA",
+      "CRL",
+      "MPC",
+      "VLO",
+      "VTRS"
+    ],
+    "lens_top": [
+      "MRNA",
+      "CRL",
+      "MPC",
+      "VLO",
+      "VTRS"
+    ],
+    "divergence": []
+  },
+  {
+    "date": "2026-12-17",
+    "timestamp_utc": "2026-12-17T19:18:15+00:00",
+    "mode": "shadow",
+    "candidates": [
+      {
+        "ticker": "APA",
+        "mom_score": 53.7418,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 53.7418,
+        "score_lens": 53.7418
+      },
+      {
+        "ticker": "BKR",
+        "mom_score": -13.8182,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -13.8182,
+        "score_lens": -13.8182
+      },
+      {
+        "ticker": "CVX",
+        "mom_score": 25.4284,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 25.4284,
+        "score_lens": 25.4284
+      },
+      {
+        "ticker": "COP",
+        "mom_score": 34.6454,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 34.6454,
+        "score_lens": 34.6454
+      },
+      {
+        "ticker": "DVN",
+        "mom_score": 6.9262,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 6.9262,
+        "score_lens": 6.9262
+      },
+      {
+        "ticker": "FANG",
+        "mom_score": 3.7187,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 3.7187,
+        "score_lens": 3.7187
+      },
+      {
+        "ticker": "EOG",
+        "mom_score": 25.9199,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 25.9199,
+        "score_lens": 25.9199
+      },
+      {
+        "ticker": "EQT",
+        "mom_score": -13.1881,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -13.1881,
+        "score_lens": -13.1881
+      },
+      {
+        "ticker": "EXE",
+        "mom_score": -19.7461,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -19.7461,
+        "score_lens": -19.7461
+      },
+      {
+        "ticker": "XOM",
+        "mom_score": 23.6229,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 23.6229,
+        "score_lens": 23.6229
+      },
+      {
+        "ticker": "HAL",
+        "mom_score": 0.5955,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 0.5955,
+        "score_lens": 0.5955
+      },
+      {
+        "ticker": "KMI",
+        "mom_score": 8.1471,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 8.1471,
+        "score_lens": 8.1471
+      },
+      {
+        "ticker": "MPC",
+        "mom_score": 67.9166,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 67.9166,
+        "score_lens": 67.9166
+      },
+      {
+        "ticker": "OXY",
+        "mom_score": 14.4958,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 14.4958,
+        "score_lens": 14.4958
+      },
+      {
+        "ticker": "OKE",
+        "mom_score": 13.1201,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 13.1201,
+        "score_lens": 13.1201
+      },
+      {
+        "ticker": "PSX",
+        "mom_score": 57.4369,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 57.4369,
+        "score_lens": 57.4369
+      },
+      {
+        "ticker": "SLB",
+        "mom_score": 12.3908,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 12.3908,
+        "score_lens": 12.3908
+      },
+      {
+        "ticker": "TRGP",
+        "mom_score": 37.3557,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 37.3557,
+        "score_lens": 37.3557
+      },
+      {
+        "ticker": "TPL",
+        "mom_score": -20.1158,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -20.1158,
+        "score_lens": -20.1158
+      },
+      {
+        "ticker": "VLO",
+        "mom_score": 65.1153,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 65.1153,
+        "score_lens": 65.1153
+      },
+      {
+        "ticker": "WMB",
+        "mom_score": 1.4072,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 1.4072,
+        "score_lens": 1.4072
+      },
+      {
+        "ticker": "NVO",
+        "mom_score": -10.2877,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -10.2877,
+        "score_lens": -10.2877
+      },
+      {
+        "ticker": "ABT",
+        "mom_score": -4.6601,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -4.6601,
+        "score_lens": -4.6601
+      },
+      {
+        "ticker": "ABBV",
+        "mom_score": 28.6923,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 28.6923,
+        "score_lens": 28.6923
+      },
+      {
+        "ticker": "A",
+        "mom_score": 28.1732,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 28.1732,
+        "score_lens": 28.1732
+      },
+      {
+        "ticker": "ALGN",
+        "mom_score": 11.2567,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 11.2567,
+        "score_lens": 11.2567
+      },
+      {
+        "ticker": "AMGN",
+        "mom_score": 32.4841,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 32.4841,
+        "score_lens": 32.4841
+      },
+      {
+        "ticker": "BAX",
+        "mom_score": 31.4145,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 31.4145,
+        "score_lens": 31.4145
+      },
+      {
+        "ticker": "BDX",
+        "mom_score": 40.399,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 40.399,
+        "score_lens": 40.399
+      },
+      {
+        "ticker": "BIIB",
+        "mom_score": 36.961,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 36.961,
+        "score_lens": 36.961
+      },
+      {
+        "ticker": "BSX",
+        "mom_score": -39.7787,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -39.7787,
+        "score_lens": -39.7787
+      },
+      {
+        "ticker": "BMY",
+        "mom_score": 19.2686,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 19.2686,
+        "score_lens": 19.2686
+      },
+      {
+        "ticker": "CAH",
+        "mom_score": 34.4646,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 34.4646,
+        "score_lens": 34.4646
+      },
+      {
+        "ticker": "COR",
+        "mom_score": 10.6244,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 10.6244,
+        "score_lens": 10.6244
+      },
+      {
+        "ticker": "CNC",
+        "mom_score": 58.9342,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 58.9342,
+        "score_lens": 58.9342
+      },
+      {
+        "ticker": "CRL",
+        "mom_score": 87.2496,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 87.2496,
+        "score_lens": 87.2496
+      },
+      {
+        "ticker": "CI",
+        "mom_score": 7.706,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 7.706,
+        "score_lens": 7.706
+      },
+      {
+        "ticker": "COO",
+        "mom_score": -12.4388,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -12.4388,
+        "score_lens": -12.4388
+      },
+      {
+        "ticker": "CVS",
+        "mom_score": 2.9912,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 2.9912,
+        "score_lens": 2.9912
+      },
+      {
+        "ticker": "DHR",
+        "mom_score": 13.4986,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 13.4986,
+        "score_lens": 13.4986
+      },
+      {
+        "ticker": "DVA",
+        "mom_score": 17.3511,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 17.3511,
+        "score_lens": 17.3511
+      },
+      {
+        "ticker": "DXCM",
+        "mom_score": 25.6683,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 25.6683,
+        "score_lens": 25.6683
+      },
+      {
+        "ticker": "EW",
+        "mom_score": 22.4303,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 22.4303,
+        "score_lens": 22.4303
+      },
+      {
+        "ticker": "ELV",
+        "mom_score": 22.4224,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 22.4224,
+        "score_lens": 22.4224
+      },
+      {
+        "ticker": "GEHC",
+        "mom_score": 17.9147,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 17.9147,
+        "score_lens": 17.9147
+      },
+      {
+        "ticker": "GILD",
+        "mom_score": 32.5957,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 32.5957,
+        "score_lens": 32.5957
+      },
+      {
+        "ticker": "HCA",
+        "mom_score": 15.3494,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 15.3494,
+        "score_lens": 15.3494
+      },
+      {
+        "ticker": "HSIC",
+        "mom_score": 10.7568,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 10.7568,
+        "score_lens": 10.7568
+      },
+      {
+        "ticker": "HUM",
+        "mom_score": 61.2299,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 61.2299,
+        "score_lens": 61.2299
+      },
+      {
+        "ticker": "IDXX",
+        "mom_score": 12.4687,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 12.4687,
+        "score_lens": 12.4687
+      },
+      {
+        "ticker": "ILMN",
+        "mom_score": 46.6205,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 46.6205,
+        "score_lens": 46.6205
+      },
+      {
+        "ticker": "INCY",
+        "mom_score": 13.0834,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 13.0834,
+        "score_lens": 13.0834
+      },
+      {
+        "ticker": "PODD",
+        "mom_score": -30.7707,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -30.7707,
+        "score_lens": -30.7707
+      },
+      {
+        "ticker": "ISRG",
+        "mom_score": -9.9268,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -9.9268,
+        "score_lens": -9.9268
+      },
+      {
+        "ticker": "IQV",
+        "mom_score": 23.6752,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 23.6752,
+        "score_lens": 23.6752
+      },
+      {
+        "ticker": "JNJ",
+        "mom_score": 29.9542,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 29.9542,
+        "score_lens": 29.9542
+      },
+      {
+        "ticker": "LH",
+        "mom_score": 35.78,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 35.78,
+        "score_lens": 35.78
+      },
+      {
+        "ticker": "LLY",
+        "mom_score": 33.2754,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 33.2754,
+        "score_lens": 33.2754
+      },
+      {
+        "ticker": "MCK",
+        "mom_score": 33.7548,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 33.7548,
+        "score_lens": 33.7548
+      },
+      {
+        "ticker": "MDT",
+        "mom_score": 16.7902,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 16.7902,
+        "score_lens": 16.7902
+      },
+      {
+        "ticker": "MRK",
+        "mom_score": 36.5075,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 36.5075,
+        "score_lens": 36.5075
+      },
+      {
+        "ticker": "MTD",
+        "mom_score": 33.9879,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 33.9879,
+        "score_lens": 33.9879
+      },
+      {
+        "ticker": "MRNA",
+        "mom_score": 476.8543,
+        "news_scalar": 1.083,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.083,
+        "score_baseline": 476.8543,
+        "score_lens": 516.1948
+      },
+      {
+        "ticker": "PFE",
+        "mom_score": 15.4271,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 15.4271,
+        "score_lens": 15.4271
+      },
+      {
+        "ticker": "DGX",
+        "mom_score": 31.7083,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 31.7083,
+        "score_lens": 31.7083
+      },
+      {
+        "ticker": "REGN",
+        "mom_score": 37.8951,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 37.8951,
+        "score_lens": 37.8951
+      },
+      {
+        "ticker": "RMD",
+        "mom_score": 4.4588,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 4.4588,
+        "score_lens": 4.4588
+      },
+      {
+        "ticker": "RVTY",
+        "mom_score": 50.9374,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 50.9374,
+        "score_lens": 50.9374
+      },
+      {
+        "ticker": "SOLV",
+        "mom_score": 11.0226,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 11.0226,
+        "score_lens": 11.0226
+      },
+      {
+        "ticker": "STE",
+        "mom_score": 8.5497,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 8.5497,
+        "score_lens": 8.5497
+      },
+      {
+        "ticker": "SYK",
+        "mom_score": -6.7874,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -6.7874,
+        "score_lens": -6.7874
+      },
+      {
+        "ticker": "TMO",
+        "mom_score": 28.0428,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 28.0428,
+        "score_lens": 28.0428
+      },
+      {
+        "ticker": "UNH",
+        "mom_score": 12.7175,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 12.7175,
+        "score_lens": 12.7175
+      },
+      {
+        "ticker": "UHS",
+        "mom_score": -0.163,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -0.163,
+        "score_lens": -0.163
+      },
+      {
+        "ticker": "VEEV",
+        "mom_score": 25.118,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 25.118,
+        "score_lens": 25.118
+      },
+      {
+        "ticker": "VRTX",
+        "mom_score": 17.3532,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 17.3532,
+        "score_lens": 17.3532
+      },
+      {
+        "ticker": "VTRS",
+        "mom_score": 62.6279,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 62.6279,
+        "score_lens": 62.6279
+      },
+      {
+        "ticker": "WAT",
+        "mom_score": 21.3966,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 21.3966,
+        "score_lens": 21.3966
+      },
+      {
+        "ticker": "WST",
+        "mom_score": 43.8788,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 43.8788,
+        "score_lens": 43.8788
+      },
+      {
+        "ticker": "ZBH",
+        "mom_score": 13.471,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": 13.471,
+        "score_lens": 13.471
+      },
+      {
+        "ticker": "ZTS",
+        "mom_score": -10.5818,
+        "news_scalar": 1.0,
+        "pead_scalar": 1.0,
+        "sm_scalar": 1.0,
+        "combined_scalar": 1.0,
+        "score_baseline": -10.5818,
+        "score_lens": -10.5818
+      }
+    ],
+    "baseline_top": [
+      "MRNA",
+      "CRL",
+      "MPC",
+      "VLO",
+      "VTRS"
+    ],
+    "lens_top": [
+      "MRNA",
+      "CRL",
+      "MPC",
+      "VLO",
+      "VTRS"
+    ],
+    "divergence": []
   }
 ]

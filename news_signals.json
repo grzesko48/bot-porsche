@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T19:13",
+  "generated": "2026-12-17T19:14",
   "signals": [
     {
       "ticker": "MRNA",
       "has_catalyst": true,
       "catalyst_type": "regulatory",
       "direction": "bullish",
-      "headline": "EMA CHMP positive opinion recommending EU marketing authorization for mFLUSIVA mRNA seasonal flu vaccine (Dec 11); EC final decision pending. Fresh regulatory tailwind within 7d.",
+      "headline": "EMA CHMP adopted a positive opinion (Dec 11) recommending EU marketing authorization for mFLUSIVA mRNA seasonal flu vaccine; EC final decision and national access pending. Fresh (<7d) regulatory tailwind, but material revenue only expected 2H 2027 (missed 2026 US contracting cycle).",
       "as_of": "2026-12-11",
-      "confidence": 0.6,
+      "confidence": 0.55,
       "source_count": 2,
       "sources": [
         {"label": "Finviz/EMA release", "url": "https://finviz.com/news/432787/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"},
-        {"label": "Zacks", "url": "https://www.zacks.com/stock/news/2877232/mrna-stock-gains-after-chmp-endorses-covid-19-influenza-combo-shot"}
+        {"label": "Stocktwits", "url": "https://stocktwits.com/news-articles/markets/equity/moderna-s-potential-1-b-flu-vaccine-gets-regulatory-recommendation-for-eu-approval/cN580ezR9ys"}
       ]
     },
     {
@@ -20,7 +20,7 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "December items are financing/housekeeping only: credit agreement amended + revolver extended to 2031 (Dec 4), $1B convertible notes, Evercore conference presentation (Dec 2). No fresh contract/acquisition/guidance-raise catalyst.",
+      "headline": "No fresh (<7d) catalyst. Latest items are financing/housekeeping and now stale: credit amendment +$500M revolver extended to 2031 (Dec 4, >7d), Evercore conference (Dec 2). No contract/acquisition/guidance-raise within window.",
       "as_of": "2026-12-04",
       "confidence": 0.4,
       "source_count": 2,
@@ -34,13 +34,13 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No catalyst within 7d. Recent context: refinery divestiture announced Nov 3 (stock -28% from Oct high), dividend +10% Oct 28, Zacks Rank #3 Hold (Dec 3 estimates drifting up). Nothing fresh.",
+      "headline": "No fresh (<7d) catalyst. Nothing new surfaced for December 2026; prior context (2026 capex outlook, April revolver, Gulf Coast fractionator offtake in-service 2028/29) all stale.",
       "as_of": "2026-12-03",
       "confidence": 0.4,
       "source_count": 2,
       "sources": [
-        {"label": "Zacks/Trefis context", "url": "https://www.trefis.com/data/companies/MPC?from=home_trending"},
-        {"label": "Seeking Alpha Q3", "url": "https://seekingalpha.com/pr/20385173"}
+        {"label": "Benzinga guidance", "url": "https://www.benzinga.com/quote/MPC/guidance"},
+        {"label": "MPC Q3 2025 release", "url": "https://seekingalpha.com/pr/20291426"}
       ]
     },
     {
@@ -48,26 +48,27 @@
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No December catalyst. Last material news Q3 results Oct 22 (St. Charles FCC optimization done). Next catalyst is Q4/FY2026 earnings Jan 28, 2027. BofA downgrade on valuation (Dec 2025).",
-      "as_of": "2026-12-16",
+      "headline": "No fresh (<7d) catalyst. Q4/FY2026 earnings not until Jan 28, 2027; $1.20 dividend payable Dec 21 (scheduled, declared earlier); Houston refinery acquisition from LyondellBasell undated/older. Nothing new in window.",
+      "as_of": "2026-12-04",
       "confidence": 0.4,
       "source_count": 2,
       "sources": [
-        {"label": "Finviz earnings date", "url": "https://finviz.com/news/428684/valero-energy-corporation-to-announce-fourth-quarter-and-full-year-2026-earnings-results-on-january-28-2027"},
-        {"label": "FinancialContent Q3", "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"}
+        {"label": "Finviz (Q4 earnings date)", "url": "https://finviz.com/news/428684/valero-energy-corporation-to-announce-fourth-quarter-and-full-year-2026-earnings-results-on-january-28-2027"},
+        {"label": "Business Wire", "url": "https://www.businesswire.com/news/home/20251204054798/en/"}
       ]
     },
     {
-      "ticker": "HUM",
+      "ticker": "VTRS",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No reliable fresh catalyst. Only a Dec 7 promotional aggregator piece with conflicting EPS figures (>=$9.50 vs transcript $15.09 vs Feb guidance $9.00). Q3 reported Nov 6; MA margin-restoration target 2028. Insufficient confirmation.",
-      "as_of": "2026-12-07",
-      "confidence": 0.3,
-      "source_count": 1,
+      "headline": "No fresh (<7d) catalyst. Q3 results Nov 5 (raised FY2026 guidance midpoints) stale; Pacira acquisition expected to close by end-Nov (no Dec confirmation); $0.12 dividend payable Dec 16 is a scheduled payment, not a catalyst.",
+      "as_of": "2026-11-05",
+      "confidence": 0.4,
+      "source_count": 2,
       "sources": [
-        {"label": "Humana IR FY2026 guidance", "url": "https://news.humana.com/press-room/press-releases/2026/humana-reports-fourth-quarter-2025-financial-results--provides"}
+        {"label": "Morningstar/PR (Q3 2026)", "url": "https://www.morningstar.com/news/pr-newswire/20261105ne89310/viatris-reports-third-quarter-2026-financial-results"},
+        {"label": "Viatris dividend (webull)", "url": "https://www.webull.com/news/15865379690734592"}
       ]
     }
   ]
