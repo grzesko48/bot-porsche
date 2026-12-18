@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-17T19:14",
-  "note": "Agent research KROK D2b (2026-12-17). No open-market insider cluster BUYS on any candidate (MRNA/CRL/MPC/VLO/VTRS). MRNA: net insider SELLING, ~$290M 12mo to Dec 8 (mostly Hoge, latest sale 2026-12-04), 100% pre-arranged 10b5-1, 0 buyers 90d. VTRS: tiny director buy (Simmons ~$5.2K) + ~$1.1M 10b5-1 sells 12mo to Dec 10; Benzinga shows no activity 90d -> not a cluster. MPC: ~5 insiders ~$13M sells 12mo, no buys. VLO: SVP sells earlier in year, no buys. CRL: no fresh insider activity found. No fresh 13F accumulation (latest 13F Q3 2026). Congress: nothing fresh/notable; STOCK Act 45d window means Dec trades may not show. Account is FLAT (0 held positions) -> no discretionary cluster-sell on a held name -> no exit-shield block. Net: NEUTRAL for all.",
+  "generated": "2026-12-18T19:15",
+  "note": "Agent research KROK D2b (2026-12-18). Brak swiezych open-market insider CLUSTER BUYS na zadnym kandydacie (MU/OKTA/DELL/AMD/HPE). MU: netto insider SELLING ~$338.5M w 12mo do 2026-12-08 (28 filingow, 11 insiderow), pojedynczy director buy ~$7.8M -> nie klaster. OKTA: director buy ~$267K (Q2), sprzedaze przewyzszaja (~$1.2M) -> nie klaster. DELL/AMD/HPE: brak swiezej aktywnosci insiderow. 13F: brak swiezej akumulacji (najnowsze 13F Q3 2026). Kongres: handel na MU (Fetterman 2026-03-30, Khanna VI-VII), AMD (Cisneros/Gottheimer V-VI), DELL (McGuire VI) — wszystko stare, STOCK Act 45d okno oznacza ze grudniowe transakcje jeszcze nie widoczne. Konto FLAT (0 pozycji) -> brak discretionary cluster-sell na trzymanej nazwie -> brak exit-shield block. Netto: NEUTRAL dla wszystkich.",
   "insiders": {
-    "MRNA": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -35, "cluster_sell": false},
-    "CRL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -60, "cluster_sell": false},
-    "MPC": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -28, "cluster_sell": false},
-    "VLO": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -10, "cluster_sell": false},
-    "VTRS": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -20, "cluster_sell": false}
+    "MU":   {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -2, "cluster_sell": false},
+    "OKTA": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -15, "cluster_sell": false},
+    "DELL": {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -5, "cluster_sell": false},
+    "AMD":  {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -8, "cluster_sell": false},
+    "HPE":  {"n_insiders": 0, "n_directors": 0, "total_usd": 0, "price_vs_52wh_pct": -5, "cluster_sell": false}
   },
   "funds": {},
   "politicians": {},

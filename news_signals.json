@@ -1,74 +1,76 @@
 {
-  "generated": "2026-12-17T19:14",
+  "generated": "2026-12-18T19:15",
   "signals": [
     {
-      "ticker": "MRNA",
+      "ticker": "MU",
       "has_catalyst": true,
-      "catalyst_type": "regulatory",
-      "direction": "bullish",
-      "headline": "EMA CHMP adopted a positive opinion (Dec 11) recommending EU marketing authorization for mFLUSIVA mRNA seasonal flu vaccine; EC final decision and national access pending. Fresh (<7d) regulatory tailwind, but material revenue only expected 2H 2027 (missed 2026 US contracting cycle).",
-      "as_of": "2026-12-11",
+      "catalyst_type": "earnings_guidance",
+      "direction": "neutral",
+      "headline": "Micron fiscal Q1'27 (Dec 17): beat — EPS $39.93 vs ~$38.4, rev $63.61B vs ~$62.1B, Q2 guide ~$68B above cons. Fundamentally strong, ale 'sell-the-news': akcja -5..-8% after hours po ~200% YTD i ~20% w 5 sesji. Sygnal mieszany -> neutral (nie gonie beatu, nie panikuje spadkiem).",
+      "as_of": "2026-12-17",
       "confidence": 0.55,
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
-        {"label": "Finviz/EMA release", "url": "https://finviz.com/news/432787/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"},
-        {"label": "Stocktwits", "url": "https://stocktwits.com/news-articles/markets/equity/moderna-s-potential-1-b-flu-vaccine-gets-regulatory-recommendation-for-eu-approval/cN580ezR9ys"}
+        {"label": "CNBC", "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"},
+        {"label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"},
+        {"label": "FX Leaders", "url": "https://www.fxleaders.com/news/2026/12/17/micron-tops-expectations-as-revenue-soars-but-mu-stock-dives-after-earnings-report/"},
+        {"label": "Beinsure", "url": "https://beinsure.com/news/micron-stock-falls-despite-record-earnings/"}
       ]
     },
     {
-      "ticker": "CRL",
+      "ticker": "OKTA",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh (<7d) catalyst. Latest items are financing/housekeeping and now stale: credit amendment +$500M revolver extended to 2031 (Dec 4, >7d), Evercore conference (Dec 2). No contract/acquisition/guidance-raise within window.",
-      "as_of": "2026-12-04",
+      "headline": "Brak swiezego (<7d) katalizatora. Q3 FY27 wyniki z 1 grudnia (rev +12%, RPO >$5B, FY guide podniesiony do ~$3.24B) juz przeterminowane (>7d); akcja spadla >8% na slabszej prognozie zysku Q4. Nic nowego w oknie.",
+      "as_of": "2026-12-01",
       "confidence": 0.4,
       "source_count": 2,
       "sources": [
-        {"label": "Business Wire (Evercore)", "url": "https://www.businesswire.com/news/home/20260112549794/en/"},
-        {"label": "8-K credit amendment", "url": "https://ir.criver.com/news-releases/news-release-details/charles-river-laboratories-provides-business-updates"}
+        {"label": "Motley Fool", "url": "https://fool.com/investing/2026/12/02/okta-s-record-deals-highlight-accelerating-growth"},
+        {"label": "Okta IR (Q3 FY27 release)", "url": "https://finviz.com/news/428822/okta-announces-third-quarter-fiscal-year-2027-financial-results"}
       ]
     },
     {
-      "ticker": "MPC",
+      "ticker": "DELL",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh (<7d) catalyst. Nothing new surfaced for December 2026; prior context (2026 capex outlook, April revolver, Gulf Coast fractionator offtake in-service 2028/29) all stale.",
-      "as_of": "2026-12-03",
+      "headline": "Brak swiezego (<7d) katalizatora. Q3 FY27 (koniec listopada): podniesiony roczny outlook AI-serwerow do ~$78B, backlog $132B, rekordowe zamowienia — ale to >7d. Zaden nowy kontrakt w grudniowym oknie nie potwierdzony.",
+      "as_of": "2026-11-25",
       "confidence": 0.4,
       "source_count": 2,
       "sources": [
-        {"label": "Benzinga guidance", "url": "https://www.benzinga.com/quote/MPC/guidance"},
-        {"label": "MPC Q3 2025 release", "url": "https://seekingalpha.com/pr/20291426"}
+        {"label": "Futurum (Q3 FY27)", "url": "https://futurumgroup.com/?p=99332"},
+        {"label": "Yahoo Finance", "url": "https://finance.yahoo.com/news/record-ai-orders-pushed-dell-144405679.html"}
       ]
     },
     {
-      "ticker": "VLO",
+      "ticker": "AMD",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh (<7d) catalyst. Q4/FY2026 earnings not until Jan 28, 2027; $1.20 dividend payable Dec 21 (scheduled, declared earlier); Houston refinery acquisition from LyondellBasell undated/older. Nothing new in window.",
-      "as_of": "2026-12-04",
+      "headline": "Brak swiezego (<7d) katalizatora. MI400/Helios launch (lipiec 2026) i umowa OpenAI 6GW (listopad 2025) przeterminowane. Konsensus ~$7.2B MI400 2026 to estymata analitykow, nie guidance. Nic nowego w grudniowym oknie.",
+      "as_of": "2026-07-23",
       "confidence": 0.4,
       "source_count": 2,
       "sources": [
-        {"label": "Finviz (Q4 earnings date)", "url": "https://finviz.com/news/428684/valero-energy-corporation-to-announce-fourth-quarter-and-full-year-2026-earnings-results-on-january-28-2027"},
-        {"label": "Business Wire", "url": "https://www.businesswire.com/news/home/20251204054798/en/"}
+        {"label": "AMD IR (Advancing AI 2026)", "url": "https://ir.amd.com/news-events/press-releases/detail/1294"},
+        {"label": "S&P Global Market Intelligence", "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/03/amd-s-next-generation-ai-chips-set-to-power-2026-data-center-growth"}
       ]
     },
     {
-      "ticker": "VTRS",
+      "ticker": "HPE",
       "has_catalyst": false,
       "catalyst_type": "none",
       "direction": "neutral",
-      "headline": "No fresh (<7d) catalyst. Q3 results Nov 5 (raised FY2026 guidance midpoints) stale; Pacira acquisition expected to close by end-Nov (no Dec confirmation); $0.12 dividend payable Dec 16 is a scheduled payment, not a catalyst.",
-      "as_of": "2026-11-05",
+      "headline": "Brak swiezego (<7d) katalizatora. Q4 FY26 wyniki z 23 listopada (FY27 guide podniesiony, GAAP EPS $1.26, FCF >=$5.5B, Vultr $1.2B Helios) juz przeterminowane. Dywidenda record date 9 grudnia to zdarzenie zaplanowane, nie katalizator.",
+      "as_of": "2026-11-23",
       "confidence": 0.4,
       "source_count": 2,
       "sources": [
-        {"label": "Morningstar/PR (Q3 2026)", "url": "https://www.morningstar.com/news/pr-newswire/20261105ne89310/viatris-reports-third-quarter-2026-financial-results"},
-        {"label": "Viatris dividend (webull)", "url": "https://www.webull.com/news/15865379690734592"}
+        {"label": "HPE IR (Q4 FY26 release)", "url": "https://finviz.com/news/426451/hpe-reports-fiscal-2026-fourth-quarter-results"},
+        {"label": "The Stack", "url": "https://www.thestack.technology/hpe-sees-networking-bonanza-thanks-amd-oracle-for-the-good-times-markets-sweat-the-margins/"}
       ]
     }
   ]

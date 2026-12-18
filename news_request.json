@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T19:16",
+  "generated": "2026-12-18T19:20",
   "freshness_days": 7,
   "instruction": "Dla każdego tickera sprawdź przez web_search świeże (<=7 dni) newsy. Oceń czy jest ISTOTNY katalizator (kontrakt, przejęcie/fuzja, zmiana prognoz, premiera produktu, decyzja regulatora, ważna rekomendacja). Szum PR/marketing = has_catalyst:false. Wymagaj >=2 niezależnych źródeł dla has_catalyst:true. Świeżość ponad pamięć: TYLKO to, co znajdziesz teraz.",
   "schema_example": {
@@ -20,28 +20,28 @@
   },
   "tickers": [
     {
-      "ticker": "MRNA",
-      "name": "MRNA",
+      "ticker": "OKTA",
+      "name": "OKTA",
       "sector": ""
     },
     {
-      "ticker": "CRL",
-      "name": "CRL",
+      "ticker": "MU",
+      "name": "MU",
       "sector": ""
     },
     {
-      "ticker": "MPC",
-      "name": "MPC",
+      "ticker": "DELL",
+      "name": "DELL",
       "sector": ""
     },
     {
-      "ticker": "VLO",
-      "name": "VLO",
+      "ticker": "AMD",
+      "name": "AMD",
       "sector": ""
     },
     {
-      "ticker": "VTRS",
-      "name": "VTRS",
+      "ticker": "HPE",
+      "name": "HPE",
       "sector": ""
     }
   ]
