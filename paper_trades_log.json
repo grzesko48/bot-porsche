@@ -2737,5 +2737,38 @@
     "value_pln": 3400.0,
     "pnl_pln": 0.0,
     "reason": "wejście (sleeve, score 6.0)"
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "NVO",
+    "tag": "core",
+    "side": "SELL",
+    "shares": 0.0997,
+    "price_usd": 38.69,
+    "value_pln": 16.01,
+    "pnl_pln": -0.82,
+    "reason": "stop trafiony (zwrot -4.9%)"
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "SELL",
+    "shares": 1345.4272,
+    "price_usd": 0.79,
+    "value_pln": 4424.94,
+    "pnl_pln": -8.38,
+    "reason": "stop trafiony (zwrot -0.2%)"
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "DOMH",
+    "tag": "sleeve",
+    "side": "BUY",
+    "shares": 1351.2219,
+    "price_usd": 0.79,
+    "value_pln": 4444.0,
+    "pnl_pln": 0.0,
+    "reason": "wejście (sleeve, score 6.6)"
   }
 ]
